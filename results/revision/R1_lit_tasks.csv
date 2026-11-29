@@ -1,0 +1,193 @@
+collection,task,model,method,n queries,n gallery,n classes,classes with < 15 relevant in gallery,gate open,P@1,P@5,P@15,ProtoOT P@1,ProtoOT P@5,ProtoOT P@15,classes with < 200 relevant in gallery,P@50,P@100,P@200,ProtoOT P@50,ProtoOT P@100,ProtoOT P@200
+officehome,Art → Clipart,DINOv2,raw,2427,4365,65,0.0,True,76.14,74.75,70.18,40.54,38.27,36.01,,,,,,,
+officehome,Art → Clipart,DINOv2,DSC (ours),2427,4365,65,0.0,True,77.34,75.14,71.03,40.54,38.27,36.01,,,,,,,
+officehome,Clipart → Art,DINOv2,raw,4365,2427,65,0.0,True,55.97,50.84,45.14,30.24,29.31,27.34,,,,,,,
+officehome,Clipart → Art,DINOv2,DSC (ours),4365,2427,65,0.0,True,61.79,58.52,53.46,30.24,29.31,27.34,,,,,,,
+officehome,Art → Clipart,CLIP,raw,2427,4365,65,0.0,True,61.43,57.93,51.86,40.54,38.27,36.01,,,,,,,
+officehome,Art → Clipart,CLIP,DSC (ours),2427,4365,65,0.0,True,62.75,59.18,54.29,40.54,38.27,36.01,,,,,,,
+officehome,Clipart → Art,CLIP,raw,4365,2427,65,0.0,True,34.98,30.17,25.76,30.24,29.31,27.34,,,,,,,
+officehome,Clipart → Art,CLIP,DSC (ours),4365,2427,65,0.0,True,47.24,43.8,38.25,30.24,29.31,27.34,,,,,,,
+officehome,Art → Clipart,SigLIP 2,raw,2427,4365,65,0.0,True,83.56,81.43,78.36,40.54,38.27,36.01,,,,,,,
+officehome,Art → Clipart,SigLIP 2,DSC (ours),2427,4365,65,0.0,True,85.66,83.22,80.59,40.54,38.27,36.01,,,,,,,
+officehome,Clipart → Art,SigLIP 2,raw,4365,2427,65,0.0,True,52.67,43.81,37.0,30.24,29.31,27.34,,,,,,,
+officehome,Clipart → Art,SigLIP 2,DSC (ours),4365,2427,65,0.0,True,78.97,75.25,68.33,30.24,29.31,27.34,,,,,,,
+officehome,Art → Clipart,Fusion (3),raw,2427,4365,65,0.0,True,81.99,79.74,76.03,40.54,38.27,36.01,,,,,,,
+officehome,Art → Clipart,Fusion (3),DSC (ours),2427,4365,65,0.0,True,82.45,80.63,76.88,40.54,38.27,36.01,,,,,,,
+officehome,Clipart → Art,Fusion (3),raw,4365,2427,65,0.0,True,58.19,51.93,44.52,30.24,29.31,27.34,,,,,,,
+officehome,Clipart → Art,Fusion (3),DSC (ours),4365,2427,65,0.0,True,70.9,67.34,61.52,30.24,29.31,27.34,,,,,,,
+officehome,Art → Product,DINOv2,raw,2427,4439,65,0.0,True,72.81,72.46,70.27,44.25,45.95,45.71,,,,,,,
+officehome,Art → Product,DINOv2,DSC (ours),2427,4439,65,0.0,True,73.55,73.23,71.28,44.25,45.95,45.71,,,,,,,
+officehome,Product → Art,DINOv2,raw,4439,2427,65,0.0,True,76.62,71.34,62.66,53.43,52.07,46.89,,,,,,,
+officehome,Product → Art,DINOv2,DSC (ours),4439,2427,65,0.0,True,78.62,72.31,64.36,53.43,52.07,46.89,,,,,,,
+officehome,Art → Product,CLIP,raw,2427,4439,65,0.0,True,59.99,58.22,54.47,44.25,45.95,45.71,,,,,,,
+officehome,Art → Product,CLIP,DSC (ours),2427,4439,65,0.0,True,63.29,62.82,60.14,44.25,45.95,45.71,,,,,,,
+officehome,Product → Art,CLIP,raw,4439,2427,65,0.0,True,64.0,54.76,44.76,53.43,52.07,46.89,,,,,,,
+officehome,Product → Art,CLIP,DSC (ours),4439,2427,65,0.0,True,70.24,62.1,53.02,53.43,52.07,46.89,,,,,,,
+officehome,Art → Product,SigLIP 2,raw,2427,4439,65,0.0,True,71.78,70.38,66.09,44.25,45.95,45.71,,,,,,,
+officehome,Art → Product,SigLIP 2,DSC (ours),2427,4439,65,0.0,True,78.45,78.52,76.36,44.25,45.95,45.71,,,,,,,
+officehome,Product → Art,SigLIP 2,raw,4439,2427,65,0.0,True,79.16,70.09,54.88,53.43,52.07,46.89,,,,,,,
+officehome,Product → Art,SigLIP 2,DSC (ours),4439,2427,65,0.0,True,86.33,82.0,72.09,53.43,52.07,46.89,,,,,,,
+officehome,Art → Product,Fusion (3),raw,2427,4439,65,0.0,True,77.17,76.68,74.82,44.25,45.95,45.71,,,,,,,
+officehome,Art → Product,Fusion (3),DSC (ours),2427,4439,65,0.0,True,78.29,79.08,77.65,44.25,45.95,45.71,,,,,,,
+officehome,Product → Art,Fusion (3),raw,4439,2427,65,0.0,True,80.09,74.47,64.67,53.43,52.07,46.89,,,,,,,
+officehome,Product → Art,Fusion (3),DSC (ours),4439,2427,65,0.0,True,83.04,78.81,70.22,53.43,52.07,46.89,,,,,,,
+officehome,Art → Real World,DINOv2,raw,2427,4357,65,0.0,True,77.21,76.29,74.8,49.94,49.24,49.55,,,,,,,
+officehome,Art → Real World,DINOv2,DSC (ours),2427,4357,65,0.0,True,78.62,77.42,76.01,49.94,49.24,49.55,,,,,,,
+officehome,Real World → Art,DINOv2,raw,4357,2427,65,0.0,True,82.42,77.77,70.06,54.9,51.81,48.17,,,,,,,
+officehome,Real World → Art,DINOv2,DSC (ours),4357,2427,65,0.0,True,82.65,77.85,70.51,54.9,51.81,48.17,,,,,,,
+officehome,Art → Real World,CLIP,raw,2427,4357,65,0.0,True,64.98,62.29,58.7,49.94,49.24,49.55,,,,,,,
+officehome,Art → Real World,CLIP,DSC (ours),2427,4357,65,0.0,True,68.03,65.41,62.18,49.94,49.24,49.55,,,,,,,
+officehome,Real World → Art,CLIP,raw,4357,2427,65,0.0,True,70.44,62.65,53.4,54.9,51.81,48.17,,,,,,,
+officehome,Real World → Art,CLIP,DSC (ours),4357,2427,65,0.0,True,71.04,65.14,57.14,54.9,51.81,48.17,,,,,,,
+officehome,Art → Real World,SigLIP 2,raw,2427,4357,65,0.0,True,78.0,75.34,69.58,49.94,49.24,49.55,,,,,,,
+officehome,Art → Real World,SigLIP 2,DSC (ours),2427,4357,65,0.0,True,80.43,78.3,74.86,49.94,49.24,49.55,,,,,,,
+officehome,Real World → Art,SigLIP 2,raw,4357,2427,65,0.0,True,82.05,73.58,61.33,54.9,51.81,48.17,,,,,,,
+officehome,Real World → Art,SigLIP 2,DSC (ours),4357,2427,65,0.0,True,83.06,77.98,69.02,54.9,51.81,48.17,,,,,,,
+officehome,Art → Real World,Fusion (3),raw,2427,4357,65,0.0,True,79.81,78.97,76.55,49.94,49.24,49.55,,,,,,,
+officehome,Art → Real World,Fusion (3),DSC (ours),2427,4357,65,0.0,True,80.96,79.97,78.2,49.94,49.24,49.55,,,,,,,
+officehome,Real World → Art,Fusion (3),raw,4357,2427,65,0.0,True,84.28,79.67,71.13,54.9,51.81,48.17,,,,,,,
+officehome,Real World → Art,Fusion (3),DSC (ours),4357,2427,65,0.0,True,85.06,80.72,73.04,54.9,51.81,48.17,,,,,,,
+officehome,Clipart → Product,DINOv2,raw,4365,4439,65,0.0,True,59.91,57.97,55.39,39.01,37.95,37.16,,,,,,,
+officehome,Clipart → Product,DINOv2,DSC (ours),4365,4439,65,0.0,True,62.61,60.91,58.69,39.01,37.95,37.16,,,,,,,
+officehome,Product → Clipart,DINOv2,raw,4439,4365,65,0.0,True,79.07,75.76,70.38,51.92,50.66,49.58,,,,,,,
+officehome,Product → Clipart,DINOv2,DSC (ours),4439,4365,65,0.0,True,79.52,75.87,70.86,51.92,50.66,49.58,,,,,,,
+officehome,Clipart → Product,CLIP,raw,4365,4439,65,0.0,True,40.6,38.97,36.16,39.01,37.95,37.16,,,,,,,
+officehome,Clipart → Product,CLIP,DSC (ours),4365,4439,65,0.0,True,51.41,49.3,46.72,39.01,37.95,37.16,,,,,,,
+officehome,Product → Clipart,CLIP,raw,4439,4365,65,0.0,True,67.47,61.45,54.18,51.92,50.66,49.58,,,,,,,
+officehome,Product → Clipart,CLIP,DSC (ours),4439,4365,65,0.0,True,71.55,66.38,60.22,51.92,50.66,49.58,,,,,,,
+officehome,Clipart → Product,SigLIP 2,raw,4365,4439,65,0.0,True,67.9,64.7,59.18,39.01,37.95,37.16,,,,,,,
+officehome,Clipart → Product,SigLIP 2,DSC (ours),4365,4439,65,0.0,True,81.47,81.56,80.04,39.01,37.95,37.16,,,,,,,
+officehome,Product → Clipart,SigLIP 2,raw,4439,4365,65,0.0,True,91.37,88.73,84.53,51.92,50.66,49.58,,,,,,,
+officehome,Product → Clipart,SigLIP 2,DSC (ours),4439,4365,65,0.0,True,92.34,90.54,87.75,51.92,50.66,49.58,,,,,,,
+officehome,Clipart → Product,Fusion (3),raw,4365,4439,65,0.0,True,66.53,65.1,62.3,39.01,37.95,37.16,,,,,,,
+officehome,Clipart → Product,Fusion (3),DSC (ours),4365,4439,65,0.0,True,72.74,71.9,69.86,39.01,37.95,37.16,,,,,,,
+officehome,Product → Clipart,Fusion (3),raw,4439,4365,65,0.0,True,86.53,83.14,77.77,51.92,50.66,49.58,,,,,,,
+officehome,Product → Clipart,Fusion (3),DSC (ours),4439,4365,65,0.0,True,87.45,83.85,79.3,51.92,50.66,49.58,,,,,,,
+officehome,Clipart → Real World,DINOv2,raw,4365,4357,65,0.0,True,60.07,57.23,54.42,40.92,40.68,39.96,,,,,,,
+officehome,Clipart → Real World,DINOv2,DSC (ours),4365,4357,65,0.0,True,65.96,64.98,62.52,40.92,40.68,39.96,,,,,,,
+officehome,Real World → Clipart,DINOv2,raw,4357,4365,65,0.0,True,82.19,79.43,73.58,51.11,52.12,50.44,,,,,,,
+officehome,Real World → Clipart,DINOv2,DSC (ours),4357,4365,65,0.0,True,81.8,78.71,73.66,51.11,52.12,50.44,,,,,,,
+officehome,Clipart → Real World,CLIP,raw,4365,4357,65,0.0,True,42.08,39.62,35.83,40.92,40.68,39.96,,,,,,,
+officehome,Clipart → Real World,CLIP,DSC (ours),4365,4357,65,0.0,True,53.54,51.72,48.21,40.92,40.68,39.96,,,,,,,
+officehome,Real World → Clipart,CLIP,raw,4357,4365,65,0.0,True,71.04,66.29,59.31,51.11,52.12,50.44,,,,,,,
+officehome,Real World → Clipart,CLIP,DSC (ours),4357,4365,65,0.0,True,71.56,67.84,61.87,51.11,52.12,50.44,,,,,,,
+officehome,Clipart → Real World,SigLIP 2,raw,4365,4357,65,0.0,True,64.65,56.09,47.31,40.92,40.68,39.96,,,,,,,
+officehome,Clipart → Real World,SigLIP 2,DSC (ours),4365,4357,65,0.0,True,82.89,81.76,78.76,40.92,40.68,39.96,,,,,,,
+officehome,Real World → Clipart,SigLIP 2,raw,4357,4365,65,0.0,True,89.44,87.31,83.8,51.11,52.12,50.44,,,,,,,
+officehome,Real World → Clipart,SigLIP 2,DSC (ours),4357,4365,65,0.0,True,88.73,87.15,84.27,51.11,52.12,50.44,,,,,,,
+officehome,Clipart → Real World,Fusion (3),raw,4365,4357,65,0.0,True,62.43,59.22,55.04,40.92,40.68,39.96,,,,,,,
+officehome,Clipart → Real World,Fusion (3),DSC (ours),4365,4357,65,0.0,True,75.83,74.52,71.92,40.92,40.68,39.96,,,,,,,
+officehome,Real World → Clipart,Fusion (3),raw,4357,4365,65,0.0,True,87.26,84.03,79.02,51.11,52.12,50.44,,,,,,,
+officehome,Real World → Clipart,Fusion (3),DSC (ours),4357,4365,65,0.0,True,86.94,84.1,79.52,51.11,52.12,50.44,,,,,,,
+officehome,Product → Real World,DINOv2,raw,4439,4357,65,0.0,True,84.93,82.64,78.63,69.34,67.27,64.74,,,,,,,
+officehome,Product → Real World,DINOv2,DSC (ours),4439,4357,65,0.0,True,84.57,83.43,79.79,69.34,67.27,64.74,,,,,,,
+officehome,Real World → Product,DINOv2,raw,4357,4439,65,0.0,True,84.05,82.62,80.08,57.72,59.32,59.72,,,,,,,
+officehome,Real World → Product,DINOv2,DSC (ours),4357,4439,65,0.0,True,83.77,82.46,79.82,57.72,59.32,59.72,,,,,,,
+officehome,Product → Real World,CLIP,raw,4439,4357,65,0.0,True,79.36,75.15,68.46,69.34,67.27,64.74,,,,,,,
+officehome,Product → Real World,CLIP,DSC (ours),4439,4357,65,0.0,True,81.05,78.13,72.92,69.34,67.27,64.74,,,,,,,
+officehome,Real World → Product,CLIP,raw,4357,4439,65,0.0,True,76.31,74.74,71.15,57.72,59.32,59.72,,,,,,,
+officehome,Real World → Product,CLIP,DSC (ours),4357,4439,65,0.0,True,77.07,75.6,72.64,57.72,59.32,59.72,,,,,,,
+officehome,Product → Real World,SigLIP 2,raw,4439,4357,65,0.0,True,92.14,88.79,80.38,69.34,67.27,64.74,,,,,,,
+officehome,Product → Real World,SigLIP 2,DSC (ours),4439,4357,65,0.0,True,93.02,90.72,86.49,69.34,67.27,64.74,,,,,,,
+officehome,Real World → Product,SigLIP 2,raw,4357,4439,65,0.0,True,86.32,85.04,80.8,57.72,59.32,59.72,,,,,,,
+officehome,Real World → Product,SigLIP 2,DSC (ours),4357,4439,65,0.0,True,87.24,86.29,83.88,57.72,59.32,59.72,,,,,,,
+officehome,Product → Real World,Fusion (3),raw,4439,4357,65,0.0,True,89.3,87.38,82.76,69.34,67.27,64.74,,,,,,,
+officehome,Product → Real World,Fusion (3),DSC (ours),4439,4357,65,0.0,True,89.55,88.56,85.0,69.34,67.27,64.74,,,,,,,
+officehome,Real World → Product,Fusion (3),raw,4357,4439,65,0.0,True,86.89,86.39,84.39,57.72,59.32,59.72,,,,,,,
+officehome,Real World → Product,Fusion (3),DSC (ours),4357,4439,65,0.0,True,87.01,86.38,84.55,57.72,59.32,59.72,,,,,,,
+domainnet7,clipart → sketch,DINOv2,raw,1959,2091,7,,True,,,,,,,0.0,87.48,84.72,80.82,82.7,82.26,80.32
+domainnet7,clipart → sketch,DINOv2,DSC (ours),1959,2091,7,,True,,,,,,,0.0,90.58,89.74,88.16,82.7,82.26,80.32
+domainnet7,sketch → clipart,DINOv2,raw,2091,1959,7,,True,,,,,,,0.0,95.16,94.18,90.28,86.69,85.57,81.59
+domainnet7,sketch → clipart,DINOv2,DSC (ours),2091,1959,7,,True,,,,,,,0.0,95.3,94.38,91.49,86.69,85.57,81.59
+domainnet7,clipart → sketch,CLIP,raw,1959,2091,7,,True,,,,,,,0.0,88.26,84.92,77.13,82.7,82.26,80.32
+domainnet7,clipart → sketch,CLIP,DSC (ours),1959,2091,7,,True,,,,,,,0.0,89.95,88.01,83.12,82.7,82.26,80.32
+domainnet7,sketch → clipart,CLIP,raw,2091,1959,7,,True,,,,,,,0.0,89.11,86.44,78.53,86.69,85.57,81.59
+domainnet7,sketch → clipart,CLIP,DSC (ours),2091,1959,7,,True,,,,,,,0.0,90.37,88.57,83.07,86.69,85.57,81.59
+domainnet7,clipart → sketch,SigLIP 2,raw,1959,2091,7,,True,,,,,,,0.0,91.8,87.46,77.71,82.7,82.26,80.32
+domainnet7,clipart → sketch,SigLIP 2,DSC (ours),1959,2091,7,,True,,,,,,,0.0,96.58,95.97,93.68,82.7,82.26,80.32
+domainnet7,sketch → clipart,SigLIP 2,raw,2091,1959,7,,True,,,,,,,0.0,93.5,91.67,83.32,86.69,85.57,81.59
+domainnet7,sketch → clipart,SigLIP 2,DSC (ours),2091,1959,7,,True,,,,,,,0.0,96.36,95.63,93.12,86.69,85.57,81.59
+domainnet7,clipart → sketch,Fusion (3),raw,1959,2091,7,,True,,,,,,,0.0,92.72,90.25,85.27,82.7,82.26,80.32
+domainnet7,clipart → sketch,Fusion (3),DSC (ours),1959,2091,7,,True,,,,,,,0.0,95.55,95.04,93.51,82.7,82.26,80.32
+domainnet7,sketch → clipart,Fusion (3),raw,2091,1959,7,,True,,,,,,,0.0,96.62,95.61,92.08,86.69,85.57,81.59
+domainnet7,sketch → clipart,Fusion (3),DSC (ours),2091,1959,7,,True,,,,,,,0.0,97.05,96.44,94.54,86.69,85.57,81.59
+domainnet7,infograph → real,DINOv2,raw,2121,4458,7,,True,,,,,,,0.0,50.9,50.7,49.88,48.74,49.28,49.6
+domainnet7,infograph → real,DINOv2,DSC (ours),2121,4458,7,,True,,,,,,,0.0,57.34,57.01,56.23,48.74,49.28,49.6
+domainnet7,real → infograph,DINOv2,raw,4458,2121,7,,True,,,,,,,0.0,86.61,78.75,62.93,75.36,68.49,56.2
+domainnet7,real → infograph,DINOv2,DSC (ours),4458,2121,7,,True,,,,,,,0.0,85.77,77.16,60.63,75.36,68.49,56.2
+domainnet7,infograph → real,CLIP,raw,2121,4458,7,,True,,,,,,,0.0,61.05,60.49,58.85,48.74,49.28,49.6
+domainnet7,infograph → real,CLIP,DSC (ours),2121,4458,7,,True,,,,,,,0.0,62.91,62.07,60.65,48.74,49.28,49.6
+domainnet7,real → infograph,CLIP,raw,4458,2121,7,,True,,,,,,,0.0,74.05,67.91,57.67,75.36,68.49,56.2
+domainnet7,real → infograph,CLIP,DSC (ours),4458,2121,7,,True,,,,,,,0.0,79.38,72.13,60.78,75.36,68.49,56.2
+domainnet7,infograph → real,SigLIP 2,raw,2121,4458,7,,True,,,,,,,0.0,71.07,70.05,67.83,48.74,49.28,49.6
+domainnet7,infograph → real,SigLIP 2,DSC (ours),2121,4458,7,,True,,,,,,,0.0,70.71,69.69,67.95,48.74,49.28,49.6
+domainnet7,real → infograph,SigLIP 2,raw,4458,2121,7,,True,,,,,,,0.0,72.97,68.33,59.06,75.36,68.49,56.2
+domainnet7,real → infograph,SigLIP 2,DSC (ours),4458,2121,7,,True,,,,,,,0.0,83.3,76.6,67.25,75.36,68.49,56.2
+domainnet7,infograph → real,Fusion (3),raw,2121,4458,7,,True,,,,,,,0.0,62.12,61.9,61.35,48.74,49.28,49.6
+domainnet7,infograph → real,Fusion (3),DSC (ours),2121,4458,7,,True,,,,,,,0.0,66.97,66.77,66.08,48.74,49.28,49.6
+domainnet7,real → infograph,Fusion (3),raw,4458,2121,7,,True,,,,,,,0.0,82.92,76.68,64.95,75.36,68.49,56.2
+domainnet7,real → infograph,Fusion (3),DSC (ours),4458,2121,7,,True,,,,,,,0.0,87.13,80.01,68.37,75.36,68.49,56.2
+domainnet7,infograph → sketch,DINOv2,raw,2121,2091,7,,True,,,,,,,0.0,53.73,51.46,48.42,45.72,45.51,43.77
+domainnet7,infograph → sketch,DINOv2,DSC (ours),2121,2091,7,,True,,,,,,,0.0,58.13,56.97,54.81,45.72,45.51,43.77
+domainnet7,sketch → infograph,DINOv2,raw,2091,2121,7,,True,,,,,,,0.0,85.39,75.64,58.22,62.92,56.41,47.08
+domainnet7,sketch → infograph,DINOv2,DSC (ours),2091,2121,7,,True,,,,,,,0.0,86.87,78.96,62.99,62.92,56.41,47.08
+domainnet7,infograph → sketch,CLIP,raw,2121,2091,7,,True,,,,,,,0.0,59.4,57.17,52.67,45.72,45.51,43.77
+domainnet7,infograph → sketch,CLIP,DSC (ours),2121,2091,7,,True,,,,,,,0.0,62.29,60.69,56.48,45.72,45.51,43.77
+domainnet7,sketch → infograph,CLIP,raw,2091,2121,7,,True,,,,,,,0.0,66.37,58.93,48.59,62.92,56.41,47.08
+domainnet7,sketch → infograph,CLIP,DSC (ours),2091,2121,7,,True,,,,,,,0.0,78.7,72.67,61.57,62.92,56.41,47.08
+domainnet7,infograph → sketch,SigLIP 2,raw,2121,2091,7,,True,,,,,,,0.0,71.91,69.13,62.45,45.72,45.51,43.77
+domainnet7,infograph → sketch,SigLIP 2,DSC (ours),2121,2091,7,,True,,,,,,,0.0,71.32,69.89,66.86,45.72,45.51,43.77
+domainnet7,sketch → infograph,SigLIP 2,raw,2091,2121,7,,True,,,,,,,0.0,70.98,62.21,51.1,62.92,56.41,47.08
+domainnet7,sketch → infograph,SigLIP 2,DSC (ours),2091,2121,7,,True,,,,,,,0.0,89.0,83.59,73.44,62.92,56.41,47.08
+domainnet7,infograph → sketch,Fusion (3),raw,2121,2091,7,,True,,,,,,,0.0,64.27,62.24,58.71,45.72,45.51,43.77
+domainnet7,infograph → sketch,Fusion (3),DSC (ours),2121,2091,7,,True,,,,,,,0.0,68.32,67.57,65.4,45.72,45.51,43.77
+domainnet7,sketch → infograph,Fusion (3),raw,2091,2121,7,,True,,,,,,,0.0,81.95,72.83,58.07,62.92,56.41,47.08
+domainnet7,sketch → infograph,Fusion (3),DSC (ours),2091,2121,7,,True,,,,,,,0.0,90.07,83.68,71.86,62.92,56.41,47.08
+domainnet7,painting → clipart,DINOv2,raw,2415,1959,7,,True,,,,,,,0.0,96.85,96.38,93.91,91.04,90.09,86.67
+domainnet7,painting → clipart,DINOv2,DSC (ours),2415,1959,7,,True,,,,,,,0.0,96.42,95.93,93.73,91.04,90.09,86.67
+domainnet7,clipart → painting,DINOv2,raw,1959,2415,7,,True,,,,,,,0.0,87.87,86.56,84.35,82.7,82.66,81.38
+domainnet7,clipart → painting,DINOv2,DSC (ours),1959,2415,7,,True,,,,,,,0.0,91.5,90.74,88.87,82.7,82.66,81.38
+domainnet7,painting → clipart,CLIP,raw,2415,1959,7,,True,,,,,,,0.0,89.88,87.56,80.08,91.04,90.09,86.67
+domainnet7,painting → clipart,CLIP,DSC (ours),2415,1959,7,,True,,,,,,,0.0,90.24,88.42,82.96,91.04,90.09,86.67
+domainnet7,clipart → painting,CLIP,raw,1959,2415,7,,True,,,,,,,0.0,82.79,80.01,74.87,82.7,82.66,81.38
+domainnet7,clipart → painting,CLIP,DSC (ours),1959,2415,7,,True,,,,,,,0.0,87.8,85.82,81.59,82.7,82.66,81.38
+domainnet7,painting → clipart,SigLIP 2,raw,2415,1959,7,,True,,,,,,,0.0,96.7,95.7,91.08,91.04,90.09,86.67
+domainnet7,painting → clipart,SigLIP 2,DSC (ours),2415,1959,7,,True,,,,,,,0.0,97.17,96.49,93.95,91.04,90.09,86.67
+domainnet7,clipart → painting,SigLIP 2,raw,1959,2415,7,,True,,,,,,,0.0,82.11,79.96,74.87,82.7,82.66,81.38
+domainnet7,clipart → painting,SigLIP 2,DSC (ours),1959,2415,7,,True,,,,,,,0.0,95.2,94.02,91.04,82.7,82.66,81.38
+domainnet7,painting → clipart,Fusion (3),raw,2415,1959,7,,True,,,,,,,0.0,97.53,97.09,95.04,91.04,90.09,86.67
+domainnet7,painting → clipart,Fusion (3),DSC (ours),2415,1959,7,,True,,,,,,,0.0,97.41,97.01,95.6,91.04,90.09,86.67
+domainnet7,clipart → painting,Fusion (3),raw,1959,2415,7,,True,,,,,,,0.0,89.12,87.53,85.03,82.7,82.66,81.38
+domainnet7,clipart → painting,Fusion (3),DSC (ours),1959,2415,7,,True,,,,,,,0.0,95.47,94.66,92.51,82.7,82.66,81.38
+domainnet7,painting → quickdraw,DINOv2,raw,2415,3500,7,,True,,,,,,,0.0,80.4,76.66,69.94,63.06,59.92,56.73
+domainnet7,painting → quickdraw,DINOv2,DSC (ours),2415,3500,7,,True,,,,,,,0.0,80.75,76.88,70.26,63.06,59.92,56.73
+domainnet7,quickdraw → painting,DINOv2,raw,3500,2415,7,,True,,,,,,,0.0,39.25,37.18,34.59,56.51,55.66,52.04
+domainnet7,quickdraw → painting,DINOv2,DSC (ours),3500,2415,7,,True,,,,,,,0.0,58.47,57.6,55.75,56.51,55.66,52.04
+domainnet7,painting → quickdraw,CLIP,raw,2415,3500,7,,True,,,,,,,0.0,72.3,67.2,58.8,63.06,59.92,56.73
+domainnet7,painting → quickdraw,CLIP,DSC (ours),2415,3500,7,,True,,,,,,,0.0,74.19,69.64,62.4,63.06,59.92,56.73
+domainnet7,quickdraw → painting,CLIP,raw,3500,2415,7,,True,,,,,,,0.0,33.58,31.48,28.66,56.51,55.66,52.04
+domainnet7,quickdraw → painting,CLIP,DSC (ours),3500,2415,7,,True,,,,,,,0.0,54.21,53.01,50.53,56.51,55.66,52.04
+domainnet7,painting → quickdraw,SigLIP 2,raw,2415,3500,7,,True,,,,,,,0.0,90.12,85.8,77.65,63.06,59.92,56.73
+domainnet7,painting → quickdraw,SigLIP 2,DSC (ours),2415,3500,7,,True,,,,,,,0.0,89.13,86.28,80.83,63.06,59.92,56.73
+domainnet7,quickdraw → painting,SigLIP 2,raw,3500,2415,7,,True,,,,,,,0.0,37.48,35.98,32.26,56.51,55.66,52.04
+domainnet7,quickdraw → painting,SigLIP 2,DSC (ours),3500,2415,7,,True,,,,,,,0.0,67.49,66.26,63.55,56.51,55.66,52.04
+domainnet7,painting → quickdraw,Fusion (3),raw,2415,3500,7,,True,,,,,,,0.0,87.63,84.37,77.98,63.06,59.92,56.73
+domainnet7,painting → quickdraw,Fusion (3),DSC (ours),2415,3500,7,,True,,,,,,,0.0,89.05,85.72,79.56,63.06,59.92,56.73
+domainnet7,quickdraw → painting,Fusion (3),raw,3500,2415,7,,True,,,,,,,0.0,40.57,38.02,35.04,56.51,55.66,52.04
+domainnet7,quickdraw → painting,Fusion (3),DSC (ours),3500,2415,7,,True,,,,,,,0.0,67.54,66.69,64.69,56.51,55.66,52.04
+domainnet7,quickdraw → real,DINOv2,raw,3500,4458,7,,True,,,,,,,0.0,29.92,29.61,29.41,61.55,61.6,61.63
+domainnet7,quickdraw → real,DINOv2,DSC (ours),3500,4458,7,,True,,,,,,,0.0,55.04,55.57,55.52,61.55,61.6,61.63
+domainnet7,real → quickdraw,DINOv2,raw,4458,3500,7,,True,,,,,,,0.0,78.87,74.38,66.97,67.24,67.02,65.41
+domainnet7,real → quickdraw,DINOv2,DSC (ours),4458,3500,7,,True,,,,,,,0.0,76.3,71.73,64.33,67.24,67.02,65.41
+domainnet7,quickdraw → real,CLIP,raw,3500,4458,7,,True,,,,,,,0.0,31.94,30.56,28.89,61.55,61.6,61.63
+domainnet7,quickdraw → real,CLIP,DSC (ours),3500,4458,7,,True,,,,,,,0.0,55.87,55.77,54.98,61.55,61.6,61.63
+domainnet7,real → quickdraw,CLIP,raw,4458,3500,7,,True,,,,,,,0.0,80.54,75.24,64.89,67.24,67.02,65.41
+domainnet7,real → quickdraw,CLIP,DSC (ours),4458,3500,7,,True,,,,,,,0.0,79.45,74.86,66.21,67.24,67.02,65.41
+domainnet7,quickdraw → real,SigLIP 2,raw,3500,4458,7,,True,,,,,,,0.0,29.08,27.79,27.32,61.55,61.6,61.63
+domainnet7,quickdraw → real,SigLIP 2,DSC (ours),3500,4458,7,,True,,,,,,,0.0,68.39,68.31,67.26,61.55,61.6,61.63
+domainnet7,real → quickdraw,SigLIP 2,raw,4458,3500,7,,True,,,,,,,0.0,89.24,85.93,79.59,67.24,67.02,65.41
+domainnet7,real → quickdraw,SigLIP 2,DSC (ours),4458,3500,7,,True,,,,,,,0.0,85.39,82.42,77.0,67.24,67.02,65.41
+domainnet7,quickdraw → real,Fusion (3),raw,3500,4458,7,,True,,,,,,,0.0,30.96,30.39,29.23,61.55,61.6,61.63
+domainnet7,quickdraw → real,Fusion (3),DSC (ours),3500,4458,7,,True,,,,,,,0.0,65.61,66.41,66.47,61.55,61.6,61.63
+domainnet7,real → quickdraw,Fusion (3),raw,4458,3500,7,,True,,,,,,,0.0,88.21,85.21,78.36,67.24,67.02,65.41
+domainnet7,real → quickdraw,Fusion (3),DSC (ours),4458,3500,7,,True,,,,,,,0.0,87.35,84.18,77.69,67.24,67.02,65.41

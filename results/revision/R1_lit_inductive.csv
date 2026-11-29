@@ -1,0 +1,865 @@
+collection,task,seed,model,method,gate open,P@1,P@5,P@15,P@50,P@100,P@200
+officehome,Art → Clipart,0,DINOv2,raw,,76.11,75.65,70.76,,,
+officehome,Art → Clipart,0,DINOv2,DSC transductive,True,77.27,75.95,71.64,,,
+officehome,Art → Clipart,0,DINOv2,DSC inductive,False,76.11,75.65,70.76,,,
+officehome,Art → Clipart,0,CLIP,raw,,63.59,59.32,52.8,,,
+officehome,Art → Clipart,0,CLIP,DSC transductive,True,63.34,60.05,54.92,,,
+officehome,Art → Clipart,0,CLIP,DSC inductive,False,63.59,59.32,52.8,,,
+officehome,Art → Clipart,0,SigLIP 2,raw,,84.93,82.7,79.45,,,
+officehome,Art → Clipart,0,SigLIP 2,DSC transductive,True,86.41,84.05,81.23,,,
+officehome,Art → Clipart,0,SigLIP 2,DSC inductive,False,84.93,82.7,79.45,,,
+officehome,Art → Clipart,0,Fusion (3),raw,,83.36,81.29,77.23,,,
+officehome,Art → Clipart,0,Fusion (3),DSC transductive,True,83.61,81.91,78.07,,,
+officehome,Art → Clipart,0,Fusion (3),DSC inductive,False,83.36,81.29,77.23,,,
+officehome,Art → Clipart,1,DINOv2,raw,,76.61,74.58,70.27,,,
+officehome,Art → Clipart,1,DINOv2,DSC transductive,True,77.43,75.11,71.33,,,
+officehome,Art → Clipart,1,DINOv2,DSC inductive,False,76.61,74.58,70.27,,,
+officehome,Art → Clipart,1,CLIP,raw,,61.53,57.83,51.81,,,
+officehome,Art → Clipart,1,CLIP,DSC transductive,True,62.93,59.24,54.05,,,
+officehome,Art → Clipart,1,CLIP,DSC inductive,False,61.53,57.83,51.81,,,
+officehome,Art → Clipart,1,SigLIP 2,raw,,83.44,81.17,78.18,,,
+officehome,Art → Clipart,1,SigLIP 2,DSC transductive,True,85.34,82.98,80.69,,,
+officehome,Art → Clipart,1,SigLIP 2,DSC inductive,False,83.44,81.17,78.18,,,
+officehome,Art → Clipart,1,Fusion (3),raw,,82.54,79.72,76.24,,,
+officehome,Art → Clipart,1,Fusion (3),DSC transductive,True,83.03,80.38,76.99,,,
+officehome,Art → Clipart,1,Fusion (3),DSC inductive,False,82.54,79.72,76.24,,,
+officehome,Art → Clipart,2,DINOv2,raw,,74.71,74.35,70.2,,,
+officehome,Art → Clipart,2,DINOv2,DSC transductive,True,76.11,74.65,70.91,,,
+officehome,Art → Clipart,2,DINOv2,DSC inductive,False,74.71,74.35,70.2,,,
+officehome,Art → Clipart,2,CLIP,raw,,60.79,57.12,51.35,,,
+officehome,Art → Clipart,2,CLIP,DSC transductive,True,62.44,58.32,53.68,,,
+officehome,Art → Clipart,2,CLIP,DSC inductive,False,60.79,57.12,51.35,,,
+officehome,Art → Clipart,2,SigLIP 2,raw,,83.11,81.19,78.14,,,
+officehome,Art → Clipart,2,SigLIP 2,DSC transductive,True,85.17,82.73,80.25,,,
+officehome,Art → Clipart,2,SigLIP 2,DSC inductive,False,83.11,81.19,78.14,,,
+officehome,Art → Clipart,2,Fusion (3),raw,,82.29,79.34,75.44,,,
+officehome,Art → Clipart,2,Fusion (3),DSC transductive,True,82.21,79.62,76.33,,,
+officehome,Art → Clipart,2,Fusion (3),DSC inductive,False,82.29,79.34,75.44,,,
+officehome,Clipart → Art,0,DINOv2,raw,,55.45,50.31,44.85,,,
+officehome,Clipart → Art,0,DINOv2,DSC transductive,True,61.39,57.94,53.06,,,
+officehome,Clipart → Art,0,DINOv2,DSC inductive,True,61.52,57.94,52.94,,,
+officehome,Clipart → Art,0,CLIP,raw,,35.42,30.0,25.82,,,
+officehome,Clipart → Art,0,CLIP,DSC transductive,True,46.46,43.06,37.73,,,
+officehome,Clipart → Art,0,CLIP,DSC inductive,True,46.14,42.97,37.77,,,
+officehome,Clipart → Art,0,SigLIP 2,raw,,53.35,44.01,37.1,,,
+officehome,Clipart → Art,0,SigLIP 2,DSC transductive,True,78.96,75.32,68.44,,,
+officehome,Clipart → Art,0,SigLIP 2,DSC inductive,True,78.46,75.31,68.34,,,
+officehome,Clipart → Art,0,Fusion (3),raw,,57.83,51.46,44.16,,,
+officehome,Clipart → Art,0,Fusion (3),DSC transductive,True,70.1,66.67,61.31,,,
+officehome,Clipart → Art,0,Fusion (3),DSC inductive,True,70.2,66.62,61.28,,,
+officehome,Clipart → Art,1,DINOv2,raw,,55.77,51.57,45.81,,,
+officehome,Clipart → Art,1,DINOv2,DSC transductive,True,62.25,59.16,54.36,,,
+officehome,Clipart → Art,1,DINOv2,DSC inductive,True,62.3,59.21,54.31,,,
+officehome,Clipart → Art,1,CLIP,raw,,36.51,30.94,26.33,,,
+officehome,Clipart → Art,1,CLIP,DSC transductive,True,48.29,44.41,38.7,,,
+officehome,Clipart → Art,1,CLIP,DSC inductive,True,48.47,44.34,38.66,,,
+officehome,Clipart → Art,1,SigLIP 2,raw,,54.13,44.35,37.45,,,
+officehome,Clipart → Art,1,SigLIP 2,DSC transductive,True,79.37,75.67,68.79,,,
+officehome,Clipart → Art,1,SigLIP 2,DSC inductive,True,79.28,75.59,68.69,,,
+officehome,Clipart → Art,1,Fusion (3),raw,,58.42,52.42,44.97,,,
+officehome,Clipart → Art,1,Fusion (3),DSC transductive,True,71.2,67.92,62.25,,,
+officehome,Clipart → Art,1,Fusion (3),DSC inductive,True,71.29,67.95,62.23,,,
+officehome,Clipart → Art,2,DINOv2,raw,,55.86,50.75,45.01,,,
+officehome,Clipart → Art,2,DINOv2,DSC transductive,True,61.84,58.58,53.26,,,
+officehome,Clipart → Art,2,DINOv2,DSC inductive,True,62.03,58.44,53.19,,,
+officehome,Clipart → Art,2,CLIP,raw,,35.01,29.96,25.66,,,
+officehome,Clipart → Art,2,CLIP,DSC transductive,True,47.1,44.45,38.78,,,
+officehome,Clipart → Art,2,CLIP,DSC inductive,True,46.83,44.24,38.73,,,
+officehome,Clipart → Art,2,SigLIP 2,raw,,52.9,43.75,37.18,,,
+officehome,Clipart → Art,2,SigLIP 2,DSC transductive,True,78.64,75.53,68.57,,,
+officehome,Clipart → Art,2,SigLIP 2,DSC inductive,True,78.46,75.41,68.5,,,
+officehome,Clipart → Art,2,Fusion (3),raw,,59.2,52.14,44.73,,,
+officehome,Clipart → Art,2,Fusion (3),DSC transductive,True,71.52,67.38,61.67,,,
+officehome,Clipart → Art,2,Fusion (3),DSC inductive,True,71.43,67.27,61.51,,,
+officehome,Art → Product,0,DINOv2,raw,,72.65,72.41,70.4,,,
+officehome,Art → Product,0,DINOv2,DSC transductive,True,72.98,73.31,71.26,,,
+officehome,Art → Product,0,DINOv2,DSC inductive,False,72.65,72.41,70.4,,,
+officehome,Art → Product,0,CLIP,raw,,60.87,58.8,55.32,,,
+officehome,Art → Product,0,CLIP,DSC transductive,True,63.67,63.49,60.94,,,
+officehome,Art → Product,0,CLIP,DSC inductive,False,60.87,58.8,55.32,,,
+officehome,Art → Product,0,SigLIP 2,raw,,72.16,70.2,66.13,,,
+officehome,Art → Product,0,SigLIP 2,DSC transductive,True,78.01,78.32,76.25,,,
+officehome,Art → Product,0,SigLIP 2,DSC inductive,False,72.16,70.2,66.13,,,
+officehome,Art → Product,0,Fusion (3),raw,,77.35,76.57,75.2,,,
+officehome,Art → Product,0,Fusion (3),DSC transductive,True,76.85,78.76,77.65,,,
+officehome,Art → Product,0,Fusion (3),DSC inductive,False,77.35,76.57,75.2,,,
+officehome,Art → Product,1,DINOv2,raw,,71.83,72.45,69.79,,,
+officehome,Art → Product,1,DINOv2,DSC transductive,True,73.89,73.26,70.94,,,
+officehome,Art → Product,1,DINOv2,DSC inductive,False,71.83,72.45,69.79,,,
+officehome,Art → Product,1,CLIP,raw,,59.47,57.35,53.64,,,
+officehome,Art → Product,1,CLIP,DSC transductive,True,62.6,61.88,58.64,,,
+officehome,Art → Product,1,CLIP,DSC inductive,False,59.47,57.35,53.64,,,
+officehome,Art → Product,1,SigLIP 2,raw,,71.25,69.41,65.19,,,
+officehome,Art → Product,1,SigLIP 2,DSC transductive,True,77.43,77.61,75.49,,,
+officehome,Art → Product,1,SigLIP 2,DSC inductive,False,71.25,69.41,65.19,,,
+officehome,Art → Product,1,Fusion (3),raw,,76.11,76.18,74.25,,,
+officehome,Art → Product,1,Fusion (3),DSC transductive,True,77.68,78.35,77.01,,,
+officehome,Art → Product,1,Fusion (3),DSC inductive,False,76.11,76.18,74.25,,,
+officehome,Art → Product,2,DINOv2,raw,,73.15,72.45,70.06,,,
+officehome,Art → Product,2,DINOv2,DSC transductive,True,74.05,73.28,70.98,,,
+officehome,Art → Product,2,DINOv2,DSC inductive,False,73.15,72.45,70.06,,,
+officehome,Art → Product,2,CLIP,raw,,59.31,57.78,53.8,,,
+officehome,Art → Product,2,CLIP,DSC transductive,True,62.27,62.03,59.41,,,
+officehome,Art → Product,2,CLIP,DSC inductive,False,59.31,57.78,53.8,,,
+officehome,Art → Product,2,SigLIP 2,raw,,71.75,70.58,65.86,,,
+officehome,Art → Product,2,SigLIP 2,DSC transductive,True,79.0,78.39,76.35,,,
+officehome,Art → Product,2,SigLIP 2,DSC inductive,False,71.75,70.58,65.86,,,
+officehome,Art → Product,2,Fusion (3),raw,,77.84,76.66,74.65,,,
+officehome,Art → Product,2,Fusion (3),DSC transductive,True,78.75,79.34,77.89,,,
+officehome,Art → Product,2,Fusion (3),DSC inductive,False,77.84,76.66,74.65,,,
+officehome,Product → Art,0,DINOv2,raw,,76.64,70.93,62.37,,,
+officehome,Product → Art,0,DINOv2,DSC transductive,True,78.39,71.76,63.96,,,
+officehome,Product → Art,0,DINOv2,DSC inductive,True,78.35,71.88,64.09,,,
+officehome,Product → Art,0,CLIP,raw,,63.84,54.6,44.32,,,
+officehome,Product → Art,0,CLIP,DSC transductive,True,70.04,61.87,52.84,,,
+officehome,Product → Art,0,CLIP,DSC inductive,True,70.26,62.02,52.97,,,
+officehome,Product → Art,0,SigLIP 2,raw,,79.02,69.92,54.75,,,
+officehome,Product → Art,0,SigLIP 2,DSC transductive,True,86.12,82.14,71.91,,,
+officehome,Product → Art,0,SigLIP 2,DSC inductive,True,86.39,82.19,71.89,,,
+officehome,Product → Art,0,Fusion (3),raw,,79.87,74.46,64.57,,,
+officehome,Product → Art,0,Fusion (3),DSC transductive,True,82.61,78.45,70.08,,,
+officehome,Product → Art,0,Fusion (3),DSC inductive,True,82.7,78.34,70.1,,,
+officehome,Product → Art,1,DINOv2,raw,,77.0,71.88,63.05,,,
+officehome,Product → Art,1,DINOv2,DSC transductive,True,79.11,72.84,64.83,,,
+officehome,Product → Art,1,DINOv2,DSC inductive,True,79.16,72.95,64.85,,,
+officehome,Product → Art,1,CLIP,raw,,63.12,54.69,44.91,,,
+officehome,Product → Art,1,CLIP,DSC transductive,True,69.41,61.81,52.88,,,
+officehome,Product → Art,1,CLIP,DSC inductive,True,69.27,61.77,53.05,,,
+officehome,Product → Art,1,SigLIP 2,raw,,78.93,69.75,54.88,,,
+officehome,Product → Art,1,SigLIP 2,DSC transductive,True,86.03,81.88,72.07,,,
+officehome,Product → Art,1,SigLIP 2,DSC inductive,True,86.48,82.01,72.1,,,
+officehome,Product → Art,1,Fusion (3),raw,,80.14,74.73,64.79,,,
+officehome,Product → Art,1,Fusion (3),DSC transductive,True,83.47,79.28,70.36,,,
+officehome,Product → Art,1,Fusion (3),DSC inductive,True,83.47,79.18,70.32,,,
+officehome,Product → Art,2,DINOv2,raw,,77.13,71.48,62.79,,,
+officehome,Product → Art,2,DINOv2,DSC transductive,True,78.98,72.46,64.32,,,
+officehome,Product → Art,2,DINOv2,DSC inductive,True,79.11,72.61,64.38,,,
+officehome,Product → Art,2,CLIP,raw,,64.6,54.75,44.66,,,
+officehome,Product → Art,2,CLIP,DSC transductive,True,70.35,62.09,52.99,,,
+officehome,Product → Art,2,CLIP,DSC inductive,True,70.66,62.09,53.14,,,
+officehome,Product → Art,2,SigLIP 2,raw,,79.38,70.58,55.05,,,
+officehome,Product → Art,2,SigLIP 2,DSC transductive,True,86.3,82.29,72.25,,,
+officehome,Product → Art,2,SigLIP 2,DSC inductive,True,86.21,82.51,72.33,,,
+officehome,Product → Art,2,Fusion (3),raw,,81.18,74.85,64.88,,,
+officehome,Product → Art,2,Fusion (3),DSC transductive,True,83.87,78.97,70.31,,,
+officehome,Product → Art,2,Fusion (3),DSC inductive,True,83.92,78.84,70.4,,,
+officehome,Art → Real World,0,DINOv2,raw,,76.36,76.16,74.82,,,
+officehome,Art → Real World,0,DINOv2,DSC transductive,True,77.43,77.15,75.91,,,
+officehome,Art → Real World,0,DINOv2,DSC inductive,True,77.35,77.03,75.83,,,
+officehome,Art → Real World,0,CLIP,raw,,64.25,62.97,59.6,,,
+officehome,Art → Real World,0,CLIP,DSC transductive,True,68.29,65.83,62.78,,,
+officehome,Art → Real World,0,CLIP,DSC inductive,True,67.71,65.68,62.67,,,
+officehome,Art → Real World,0,SigLIP 2,raw,,78.25,75.78,69.73,,,
+officehome,Art → Real World,0,SigLIP 2,DSC transductive,True,80.15,78.15,74.78,,,
+officehome,Art → Real World,0,SigLIP 2,DSC inductive,True,79.9,77.99,74.62,,,
+officehome,Art → Real World,0,Fusion (3),raw,,80.23,79.52,76.89,,,
+officehome,Art → Real World,0,Fusion (3),DSC transductive,True,80.89,80.25,78.34,,,
+officehome,Art → Real World,0,Fusion (3),DSC inductive,True,80.72,79.95,78.27,,,
+officehome,Art → Real World,1,DINOv2,raw,,77.1,75.88,74.73,,,
+officehome,Art → Real World,1,DINOv2,DSC transductive,True,78.67,77.18,75.92,,,
+officehome,Art → Real World,1,DINOv2,DSC inductive,True,78.58,77.18,75.91,,,
+officehome,Art → Real World,1,CLIP,raw,,63.01,60.96,57.97,,,
+officehome,Art → Real World,1,CLIP,DSC transductive,True,66.47,64.74,61.92,,,
+officehome,Art → Real World,1,CLIP,DSC inductive,True,66.31,64.45,61.71,,,
+officehome,Art → Real World,1,SigLIP 2,raw,,78.34,75.35,69.73,,,
+officehome,Art → Real World,1,SigLIP 2,DSC transductive,True,81.3,78.78,75.19,,,
+officehome,Art → Real World,1,SigLIP 2,DSC inductive,True,80.72,78.62,74.85,,,
+officehome,Art → Real World,1,Fusion (3),raw,,78.75,78.34,76.27,,,
+officehome,Art → Real World,1,Fusion (3),DSC transductive,True,80.48,79.69,78.0,,,
+officehome,Art → Real World,1,Fusion (3),DSC inductive,True,80.07,79.42,77.8,,,
+officehome,Art → Real World,2,DINOv2,raw,,76.44,75.86,74.05,,,
+officehome,Art → Real World,2,DINOv2,DSC transductive,True,77.68,77.03,75.52,,,
+officehome,Art → Real World,2,DINOv2,DSC inductive,True,77.68,76.92,75.47,,,
+officehome,Art → Real World,2,CLIP,raw,,63.59,62.08,58.26,,,
+officehome,Art → Real World,2,CLIP,DSC transductive,True,68.45,65.32,61.7,,,
+officehome,Art → Real World,2,CLIP,DSC inductive,True,67.71,65.09,61.6,,,
+officehome,Art → Real World,2,SigLIP 2,raw,,77.27,74.61,69.23,,,
+officehome,Art → Real World,2,SigLIP 2,DSC transductive,True,80.72,78.15,74.76,,,
+officehome,Art → Real World,2,SigLIP 2,DSC inductive,True,80.31,78.07,74.49,,,
+officehome,Art → Real World,2,Fusion (3),raw,,79.24,78.8,76.24,,,
+officehome,Art → Real World,2,Fusion (3),DSC transductive,True,81.05,79.87,77.81,,,
+officehome,Art → Real World,2,Fusion (3),DSC inductive,True,80.89,79.51,77.57,,,
+officehome,Real World → Art,0,DINOv2,raw,,83.12,78.21,70.37,,,
+officehome,Real World → Art,0,DINOv2,DSC transductive,True,82.89,78.16,70.74,,,
+officehome,Real World → Art,0,DINOv2,DSC inductive,True,82.98,78.24,70.76,,,
+officehome,Real World → Art,0,CLIP,raw,,71.33,63.28,53.85,,,
+officehome,Real World → Art,0,CLIP,DSC transductive,True,71.19,65.75,57.69,,,
+officehome,Real World → Art,0,CLIP,DSC inductive,True,71.51,65.45,57.7,,,
+officehome,Real World → Art,0,SigLIP 2,raw,,81.74,74.05,61.78,,,
+officehome,Real World → Art,0,SigLIP 2,DSC transductive,True,82.39,78.15,69.09,,,
+officehome,Real World → Art,0,SigLIP 2,DSC inductive,True,82.39,78.08,68.83,,,
+officehome,Real World → Art,0,Fusion (3),raw,,84.27,79.8,71.57,,,
+officehome,Real World → Art,0,Fusion (3),DSC transductive,True,85.09,80.78,73.13,,,
+officehome,Real World → Art,0,Fusion (3),DSC inductive,True,85.18,80.78,73.1,,,
+officehome,Real World → Art,1,DINOv2,raw,,81.79,77.31,69.58,,,
+officehome,Real World → Art,1,DINOv2,DSC transductive,True,82.2,77.47,70.04,,,
+officehome,Real World → Art,1,DINOv2,DSC inductive,True,82.29,77.53,70.09,,,
+officehome,Real World → Art,1,CLIP,raw,,70.28,62.59,53.4,,,
+officehome,Real World → Art,1,CLIP,DSC transductive,True,70.64,64.76,57.18,,,
+officehome,Real World → Art,1,CLIP,DSC inductive,True,70.92,64.58,57.02,,,
+officehome,Real World → Art,1,SigLIP 2,raw,,81.7,73.28,61.11,,,
+officehome,Real World → Art,1,SigLIP 2,DSC transductive,True,83.07,77.69,69.0,,,
+officehome,Real World → Art,1,SigLIP 2,DSC inductive,True,82.89,77.64,68.62,,,
+officehome,Real World → Art,1,Fusion (3),raw,,84.13,79.19,70.55,,,
+officehome,Real World → Art,1,Fusion (3),DSC transductive,True,84.82,80.06,72.63,,,
+officehome,Real World → Art,1,Fusion (3),DSC inductive,True,85.05,80.06,72.61,,,
+officehome,Real World → Art,2,DINOv2,raw,,82.2,77.28,69.88,,,
+officehome,Real World → Art,2,DINOv2,DSC transductive,True,82.25,77.3,70.29,,,
+officehome,Real World → Art,2,DINOv2,DSC inductive,True,82.2,77.43,70.37,,,
+officehome,Real World → Art,2,CLIP,raw,,70.46,62.6,53.5,,,
+officehome,Real World → Art,2,CLIP,DSC transductive,True,71.19,64.97,57.35,,,
+officehome,Real World → Art,2,CLIP,DSC inductive,True,71.38,64.83,57.33,,,
+officehome,Real World → Art,2,SigLIP 2,raw,,81.83,73.47,61.25,,,
+officehome,Real World → Art,2,SigLIP 2,DSC transductive,True,83.35,77.98,68.91,,,
+officehome,Real World → Art,2,SigLIP 2,DSC inductive,True,83.21,77.95,68.69,,,
+officehome,Real World → Art,2,Fusion (3),raw,,84.27,79.53,71.05,,,
+officehome,Real World → Art,2,Fusion (3),DSC transductive,True,84.95,80.54,72.97,,,
+officehome,Real World → Art,2,Fusion (3),DSC inductive,True,84.91,80.49,72.99,,,
+officehome,Clipart → Product,0,DINOv2,raw,,60.11,58.55,55.72,,,
+officehome,Clipart → Product,0,DINOv2,DSC transductive,True,62.94,61.33,59.0,,,
+officehome,Clipart → Product,0,DINOv2,DSC inductive,True,62.98,61.26,58.89,,,
+officehome,Clipart → Product,0,CLIP,raw,,41.03,38.83,36.08,,,
+officehome,Clipart → Product,0,CLIP,DSC transductive,True,51.62,49.04,46.52,,,
+officehome,Clipart → Product,0,CLIP,DSC inductive,True,51.3,48.98,46.44,,,
+officehome,Clipart → Product,0,SigLIP 2,raw,,67.91,65.6,59.81,,,
+officehome,Clipart → Product,0,SigLIP 2,DSC transductive,True,82.11,82.13,80.55,,,
+officehome,Clipart → Product,0,SigLIP 2,DSC inductive,True,82.06,82.09,80.6,,,
+officehome,Clipart → Product,0,Fusion (3),raw,,66.91,65.72,62.68,,,
+officehome,Clipart → Product,0,Fusion (3),DSC transductive,True,72.84,72.5,70.35,,,
+officehome,Clipart → Product,0,Fusion (3),DSC inductive,True,72.84,72.41,70.34,,,
+officehome,Clipart → Product,1,DINOv2,raw,,60.47,58.75,55.99,,,
+officehome,Clipart → Product,1,DINOv2,DSC transductive,True,63.72,62.01,59.46,,,
+officehome,Clipart → Product,1,DINOv2,DSC inductive,True,63.67,62.06,59.46,,,
+officehome,Clipart → Product,1,CLIP,raw,,41.44,39.59,36.79,,,
+officehome,Clipart → Product,1,CLIP,DSC transductive,True,52.49,49.72,47.2,,,
+officehome,Clipart → Product,1,CLIP,DSC inductive,True,52.21,49.65,47.14,,,
+officehome,Clipart → Product,1,SigLIP 2,raw,,68.14,64.9,59.36,,,
+officehome,Clipart → Product,1,SigLIP 2,DSC transductive,True,81.56,81.67,80.15,,,
+officehome,Clipart → Product,1,SigLIP 2,DSC inductive,True,81.65,81.58,80.07,,,
+officehome,Clipart → Product,1,Fusion (3),raw,,66.82,66.16,63.1,,,
+officehome,Clipart → Product,1,Fusion (3),DSC transductive,True,73.35,73.14,70.8,,,
+officehome,Clipart → Product,1,Fusion (3),DSC inductive,True,73.44,73.13,70.77,,,
+officehome,Clipart → Product,2,DINOv2,raw,,59.52,57.32,54.36,,,
+officehome,Clipart → Product,2,DINOv2,DSC transductive,True,62.35,60.7,58.06,,,
+officehome,Clipart → Product,2,DINOv2,DSC inductive,True,62.3,60.68,58.04,,,
+officehome,Clipart → Product,2,CLIP,raw,,39.84,38.8,35.96,,,
+officehome,Clipart → Product,2,CLIP,DSC transductive,True,51.48,49.63,47.15,,,
+officehome,Clipart → Product,2,CLIP,DSC inductive,True,51.3,49.34,46.93,,,
+officehome,Clipart → Product,2,SigLIP 2,raw,,67.18,64.22,58.64,,,
+officehome,Clipart → Product,2,SigLIP 2,DSC transductive,True,80.88,80.79,79.43,,,
+officehome,Clipart → Product,2,SigLIP 2,DSC inductive,True,81.06,80.75,79.41,,,
+officehome,Clipart → Product,2,Fusion (3),raw,,65.59,64.81,61.47,,,
+officehome,Clipart → Product,2,Fusion (3),DSC transductive,True,73.21,71.91,69.51,,,
+officehome,Clipart → Product,2,Fusion (3),DSC inductive,True,73.16,71.97,69.51,,,
+officehome,Product → Clipart,0,DINOv2,raw,,78.62,75.03,69.81,,,
+officehome,Product → Clipart,0,DINOv2,DSC transductive,True,78.12,75.0,70.26,,,
+officehome,Product → Clipart,0,DINOv2,DSC inductive,True,78.08,75.02,70.22,,,
+officehome,Product → Clipart,0,CLIP,raw,,66.71,60.77,53.62,,,
+officehome,Product → Clipart,0,CLIP,DSC transductive,True,71.79,66.06,59.93,,,
+officehome,Product → Clipart,0,CLIP,DSC inductive,True,71.97,66.09,59.95,,,
+officehome,Product → Clipart,0,SigLIP 2,raw,,91.19,88.54,84.38,,,
+officehome,Product → Clipart,0,SigLIP 2,DSC transductive,True,92.5,90.35,87.68,,,
+officehome,Product → Clipart,0,SigLIP 2,DSC inductive,True,92.54,90.36,87.59,,,
+officehome,Product → Clipart,0,Fusion (3),raw,,86.12,82.52,77.24,,,
+officehome,Product → Clipart,0,Fusion (3),DSC transductive,True,86.75,83.36,78.86,,,
+officehome,Product → Clipart,0,Fusion (3),DSC inductive,True,86.7,83.36,78.83,,,
+officehome,Product → Clipart,1,DINOv2,raw,,79.47,76.22,70.66,,,
+officehome,Product → Clipart,1,DINOv2,DSC transductive,True,79.96,76.43,71.16,,,
+officehome,Product → Clipart,1,DINOv2,DSC inductive,True,79.92,76.42,71.17,,,
+officehome,Product → Clipart,1,CLIP,raw,,67.12,62.09,54.37,,,
+officehome,Product → Clipart,1,CLIP,DSC transductive,True,71.56,66.46,60.15,,,
+officehome,Product → Clipart,1,CLIP,DSC inductive,True,71.65,66.51,60.19,,,
+officehome,Product → Clipart,1,SigLIP 2,raw,,91.69,88.69,84.56,,,
+officehome,Product → Clipart,1,SigLIP 2,DSC transductive,True,92.45,90.45,87.7,,,
+officehome,Product → Clipart,1,SigLIP 2,DSC inductive,True,92.54,90.43,87.75,,,
+officehome,Product → Clipart,1,Fusion (3),raw,,86.43,83.35,77.83,,,
+officehome,Product → Clipart,1,Fusion (3),DSC transductive,True,87.56,83.88,79.21,,,
+officehome,Product → Clipart,1,Fusion (3),DSC inductive,True,87.47,83.84,79.22,,,
+officehome,Product → Clipart,2,DINOv2,raw,,78.71,75.61,70.21,,,
+officehome,Product → Clipart,2,DINOv2,DSC transductive,True,79.02,75.45,70.6,,,
+officehome,Product → Clipart,2,DINOv2,DSC inductive,True,78.89,75.46,70.58,,,
+officehome,Product → Clipart,2,CLIP,raw,,67.61,61.0,54.07,,,
+officehome,Product → Clipart,2,CLIP,DSC transductive,True,71.02,66.11,60.0,,,
+officehome,Product → Clipart,2,CLIP,DSC inductive,True,71.02,66.2,60.05,,,
+officehome,Product → Clipart,2,SigLIP 2,raw,,92.09,89.44,84.84,,,
+officehome,Product → Clipart,2,SigLIP 2,DSC transductive,True,92.5,90.94,87.92,,,
+officehome,Product → Clipart,2,SigLIP 2,DSC inductive,True,92.36,90.94,87.82,,,
+officehome,Product → Clipart,2,Fusion (3),raw,,86.66,82.97,78.01,,,
+officehome,Product → Clipart,2,Fusion (3),DSC transductive,True,87.51,83.88,79.51,,,
+officehome,Product → Clipart,2,Fusion (3),DSC inductive,True,87.33,83.85,79.55,,,
+officehome,Clipart → Real World,0,DINOv2,raw,,59.42,56.91,54.12,,,
+officehome,Clipart → Real World,0,DINOv2,DSC transductive,True,65.45,64.5,62.12,,,
+officehome,Clipart → Real World,0,DINOv2,DSC inductive,True,65.36,64.46,62.09,,,
+officehome,Clipart → Real World,0,CLIP,raw,,42.45,39.27,35.65,,,
+officehome,Clipart → Real World,0,CLIP,DSC transductive,True,52.26,50.8,47.57,,,
+officehome,Clipart → Real World,0,CLIP,DSC inductive,True,52.35,50.45,47.45,,,
+officehome,Clipart → Real World,0,SigLIP 2,raw,,65.36,56.68,47.85,,,
+officehome,Clipart → Real World,0,SigLIP 2,DSC transductive,True,82.25,81.71,78.74,,,
+officehome,Clipart → Real World,0,SigLIP 2,DSC inductive,True,82.11,81.7,78.75,,,
+officehome,Clipart → Real World,0,Fusion (3),raw,,62.53,59.26,54.87,,,
+officehome,Clipart → Real World,0,Fusion (3),DSC transductive,True,75.76,74.27,71.82,,,
+officehome,Clipart → Real World,0,Fusion (3),DSC inductive,True,75.72,74.14,71.71,,,
+officehome,Clipart → Real World,1,DINOv2,raw,,60.66,57.84,55.23,,,
+officehome,Clipart → Real World,1,DINOv2,DSC transductive,True,66.45,65.87,63.3,,,
+officehome,Clipart → Real World,1,DINOv2,DSC inductive,True,66.27,65.9,63.3,,,
+officehome,Clipart → Real World,1,CLIP,raw,,43.95,40.69,36.55,,,
+officehome,Clipart → Real World,1,CLIP,DSC transductive,True,54.5,52.67,48.81,,,
+officehome,Clipart → Real World,1,CLIP,DSC inductive,True,54.54,52.46,48.69,,,
+officehome,Clipart → Real World,1,SigLIP 2,raw,,65.77,56.8,48.04,,,
+officehome,Clipart → Real World,1,SigLIP 2,DSC transductive,True,83.48,82.27,79.32,,,
+officehome,Clipart → Real World,1,SigLIP 2,DSC inductive,True,83.48,82.22,79.3,,,
+officehome,Clipart → Real World,1,Fusion (3),raw,,62.12,59.71,55.52,,,
+officehome,Clipart → Real World,1,Fusion (3),DSC transductive,True,76.45,75.07,72.57,,,
+officehome,Clipart → Real World,1,Fusion (3),DSC inductive,True,76.27,75.01,72.53,,,
+officehome,Clipart → Real World,2,DINOv2,raw,,59.65,56.28,53.69,,,
+officehome,Clipart → Real World,2,DINOv2,DSC transductive,True,65.31,64.36,62.0,,,
+officehome,Clipart → Real World,2,DINOv2,DSC inductive,True,65.18,64.27,61.97,,,
+officehome,Clipart → Real World,2,CLIP,raw,,42.58,39.25,35.66,,,
+officehome,Clipart → Real World,2,CLIP,DSC transductive,True,53.54,51.71,48.38,,,
+officehome,Clipart → Real World,2,CLIP,DSC inductive,True,53.31,51.46,48.25,,,
+officehome,Clipart → Real World,2,SigLIP 2,raw,,64.17,55.75,47.21,,,
+officehome,Clipart → Real World,2,SigLIP 2,DSC transductive,True,82.25,81.08,78.42,,,
+officehome,Clipart → Real World,2,SigLIP 2,DSC inductive,True,82.47,81.01,78.34,,,
+officehome,Clipart → Real World,2,Fusion (3),raw,,61.89,58.66,54.53,,,
+officehome,Clipart → Real World,2,Fusion (3),DSC transductive,True,75.22,73.97,71.6,,,
+officehome,Clipart → Real World,2,Fusion (3),DSC inductive,True,75.08,73.77,71.49,,,
+officehome,Real World → Clipart,0,DINOv2,raw,,82.39,79.88,73.9,,,
+officehome,Real World → Clipart,0,DINOv2,DSC transductive,True,81.65,78.9,73.92,,,
+officehome,Real World → Clipart,0,DINOv2,DSC inductive,True,81.7,79.06,73.91,,,
+officehome,Real World → Clipart,0,CLIP,raw,,71.19,66.7,59.48,,,
+officehome,Real World → Clipart,0,CLIP,DSC transductive,True,71.28,68.28,61.98,,,
+officehome,Real World → Clipart,0,CLIP,DSC inductive,True,71.19,68.43,62.0,,,
+officehome,Real World → Clipart,0,SigLIP 2,raw,,90.0,87.5,83.87,,,
+officehome,Real World → Clipart,0,SigLIP 2,DSC transductive,True,88.81,86.99,84.02,,,
+officehome,Real World → Clipart,0,SigLIP 2,DSC inductive,True,89.13,87.08,84.02,,,
+officehome,Real World → Clipart,0,Fusion (3),raw,,87.57,84.3,79.18,,,
+officehome,Real World → Clipart,0,Fusion (3),DSC transductive,True,87.2,84.25,79.4,,,
+officehome,Real World → Clipart,0,Fusion (3),DSC inductive,True,87.66,84.19,79.37,,,
+officehome,Real World → Clipart,1,DINOv2,raw,,81.38,78.63,73.09,,,
+officehome,Real World → Clipart,1,DINOv2,DSC transductive,True,81.42,77.76,73.17,,,
+officehome,Real World → Clipart,1,DINOv2,DSC inductive,True,81.42,77.86,73.14,,,
+officehome,Real World → Clipart,1,CLIP,raw,,70.73,66.17,58.86,,,
+officehome,Real World → Clipart,1,CLIP,DSC transductive,True,71.74,67.67,61.64,,,
+officehome,Real World → Clipart,1,CLIP,DSC inductive,True,71.79,67.69,61.55,,,
+officehome,Real World → Clipart,1,SigLIP 2,raw,,88.94,86.82,83.34,,,
+officehome,Real World → Clipart,1,SigLIP 2,DSC transductive,True,88.07,86.39,83.77,,,
+officehome,Real World → Clipart,1,SigLIP 2,DSC inductive,True,88.12,86.5,83.84,,,
+officehome,Real World → Clipart,1,Fusion (3),raw,,86.24,83.54,78.53,,,
+officehome,Real World → Clipart,1,Fusion (3),DSC transductive,True,86.01,83.43,79.12,,,
+officehome,Real World → Clipart,1,Fusion (3),DSC inductive,True,86.1,83.46,79.11,,,
+officehome,Real World → Clipart,2,DINOv2,raw,,81.97,79.1,73.36,,,
+officehome,Real World → Clipart,2,DINOv2,DSC transductive,True,81.1,78.72,73.32,,,
+officehome,Real World → Clipart,2,DINOv2,DSC inductive,True,81.33,78.83,73.37,,,
+officehome,Real World → Clipart,2,CLIP,raw,,70.6,66.6,59.62,,,
+officehome,Real World → Clipart,2,CLIP,DSC transductive,True,71.15,68.39,62.21,,,
+officehome,Real World → Clipart,2,CLIP,DSC inductive,True,71.7,68.58,62.34,,,
+officehome,Real World → Clipart,2,SigLIP 2,raw,,89.54,86.97,83.54,,,
+officehome,Real World → Clipart,2,SigLIP 2,DSC transductive,True,88.21,86.76,83.98,,,
+officehome,Real World → Clipart,2,SigLIP 2,DSC inductive,True,88.76,86.92,84.11,,,
+officehome,Real World → Clipart,2,Fusion (3),raw,,87.16,83.8,78.72,,,
+officehome,Real World → Clipart,2,Fusion (3),DSC transductive,True,86.65,83.9,79.22,,,
+officehome,Real World → Clipart,2,Fusion (3),DSC inductive,True,86.88,83.99,79.31,,,
+officehome,Product → Real World,0,DINOv2,raw,,84.91,82.52,78.29,,,
+officehome,Product → Real World,0,DINOv2,DSC transductive,True,84.55,83.42,79.47,,,
+officehome,Product → Real World,0,DINOv2,DSC inductive,True,84.59,83.36,79.5,,,
+officehome,Product → Real World,0,CLIP,raw,,79.25,74.63,68.02,,,
+officehome,Product → Real World,0,CLIP,DSC transductive,True,80.86,77.49,72.52,,,
+officehome,Product → Real World,0,CLIP,DSC inductive,True,80.64,77.48,72.45,,,
+officehome,Product → Real World,0,SigLIP 2,raw,,91.91,88.68,79.96,,,
+officehome,Product → Real World,0,SigLIP 2,DSC transductive,True,93.04,90.4,86.12,,,
+officehome,Product → Real World,0,SigLIP 2,DSC inductive,True,93.17,90.43,85.97,,,
+officehome,Product → Real World,0,Fusion (3),raw,,89.62,87.07,82.54,,,
+officehome,Product → Real World,0,Fusion (3),DSC transductive,True,89.98,88.39,84.71,,,
+officehome,Product → Real World,0,Fusion (3),DSC inductive,True,89.85,88.4,84.62,,,
+officehome,Product → Real World,1,DINOv2,raw,,85.35,83.12,79.16,,,
+officehome,Product → Real World,1,DINOv2,DSC transductive,True,84.73,83.76,80.23,,,
+officehome,Product → Real World,1,DINOv2,DSC inductive,True,84.64,83.7,80.28,,,
+officehome,Product → Real World,1,CLIP,raw,,80.01,75.57,68.75,,,
+officehome,Product → Real World,1,CLIP,DSC transductive,True,81.13,78.53,73.08,,,
+officehome,Product → Real World,1,CLIP,DSC inductive,True,81.18,78.49,73.02,,,
+officehome,Product → Real World,1,SigLIP 2,raw,,92.32,89.12,80.75,,,
+officehome,Product → Real World,1,SigLIP 2,DSC transductive,True,93.22,90.83,86.61,,,
+officehome,Product → Real World,1,SigLIP 2,DSC inductive,True,92.99,90.88,86.52,,,
+officehome,Product → Real World,1,Fusion (3),raw,,89.71,87.87,83.29,,,
+officehome,Product → Real World,1,Fusion (3),DSC transductive,True,89.53,88.95,85.4,,,
+officehome,Product → Real World,1,Fusion (3),DSC inductive,True,89.35,88.91,85.37,,,
+officehome,Product → Real World,2,DINOv2,raw,,84.73,82.82,78.74,,,
+officehome,Product → Real World,2,DINOv2,DSC transductive,True,83.87,83.52,79.88,,,
+officehome,Product → Real World,2,DINOv2,DSC inductive,True,83.83,83.48,79.89,,,
+officehome,Product → Real World,2,CLIP,raw,,78.89,74.47,68.3,,,
+officehome,Product → Real World,2,CLIP,DSC transductive,True,81.04,77.99,72.76,,,
+officehome,Product → Real World,2,CLIP,DSC inductive,True,81.09,77.82,72.7,,,
+officehome,Product → Real World,2,SigLIP 2,raw,,92.32,88.92,80.75,,,
+officehome,Product → Real World,2,SigLIP 2,DSC transductive,True,92.9,90.85,86.66,,,
+officehome,Product → Real World,2,SigLIP 2,DSC inductive,True,92.9,90.85,86.52,,,
+officehome,Product → Real World,2,Fusion (3),raw,,89.53,87.71,82.86,,,
+officehome,Product → Real World,2,Fusion (3),DSC transductive,True,89.71,88.79,85.13,,,
+officehome,Product → Real World,2,Fusion (3),DSC inductive,True,89.67,88.71,85.08,,,
+officehome,Real World → Product,0,DINOv2,raw,,84.68,82.85,80.37,,,
+officehome,Real World → Product,0,DINOv2,DSC transductive,True,83.99,82.57,79.94,,,
+officehome,Real World → Product,0,DINOv2,DSC inductive,True,83.76,82.56,80.0,,,
+officehome,Real World → Product,0,CLIP,raw,,75.87,75.24,71.43,,,
+officehome,Real World → Product,0,CLIP,DSC transductive,True,77.29,75.7,72.63,,,
+officehome,Real World → Product,0,CLIP,DSC inductive,True,77.06,75.61,72.51,,,
+officehome,Real World → Product,0,SigLIP 2,raw,,86.15,85.27,80.79,,,
+officehome,Real World → Product,0,SigLIP 2,DSC transductive,True,86.74,86.07,83.38,,,
+officehome,Real World → Product,0,SigLIP 2,DSC inductive,True,86.56,85.83,83.26,,,
+officehome,Real World → Product,0,Fusion (3),raw,,86.88,86.42,84.56,,,
+officehome,Real World → Product,0,Fusion (3),DSC transductive,True,86.65,86.39,84.63,,,
+officehome,Real World → Product,0,Fusion (3),DSC inductive,True,86.61,86.28,84.61,,,
+officehome,Real World → Product,1,DINOv2,raw,,84.4,82.48,80.02,,,
+officehome,Real World → Product,1,DINOv2,DSC transductive,True,84.04,82.33,79.9,,,
+officehome,Real World → Product,1,DINOv2,DSC inductive,True,83.81,82.28,79.87,,,
+officehome,Real World → Product,1,CLIP,raw,,76.19,74.7,71.13,,,
+officehome,Real World → Product,1,CLIP,DSC transductive,True,77.06,75.59,72.66,,,
+officehome,Real World → Product,1,CLIP,DSC inductive,True,76.88,75.41,72.5,,,
+officehome,Real World → Product,1,SigLIP 2,raw,,85.73,84.42,80.46,,,
+officehome,Real World → Product,1,SigLIP 2,DSC transductive,True,86.56,85.88,83.63,,,
+officehome,Real World → Product,1,SigLIP 2,DSC inductive,True,86.51,85.67,83.45,,,
+officehome,Real World → Product,1,Fusion (3),raw,,86.28,86.29,84.31,,,
+officehome,Real World → Product,1,Fusion (3),DSC transductive,True,86.65,86.23,84.56,,,
+officehome,Real World → Product,1,Fusion (3),DSC inductive,True,86.74,86.19,84.5,,,
+officehome,Real World → Product,2,DINOv2,raw,,83.81,82.41,79.86,,,
+officehome,Real World → Product,2,DINOv2,DSC transductive,True,83.85,82.35,79.6,,,
+officehome,Real World → Product,2,DINOv2,DSC inductive,False,83.81,82.41,79.86,,,
+officehome,Real World → Product,2,CLIP,raw,,76.33,74.53,71.0,,,
+officehome,Real World → Product,2,CLIP,DSC transductive,True,76.06,75.09,72.37,,,
+officehome,Real World → Product,2,CLIP,DSC inductive,False,76.33,74.53,71.0,,,
+officehome,Real World → Product,2,SigLIP 2,raw,,84.95,83.97,80.3,,,
+officehome,Real World → Product,2,SigLIP 2,DSC transductive,True,86.83,85.8,83.42,,,
+officehome,Real World → Product,2,SigLIP 2,DSC inductive,False,84.95,83.97,80.3,,,
+officehome,Real World → Product,2,Fusion (3),raw,,86.38,86.14,84.1,,,
+officehome,Real World → Product,2,Fusion (3),DSC transductive,True,86.74,86.18,84.28,,,
+officehome,Real World → Product,2,Fusion (3),DSC inductive,False,86.38,86.14,84.1,,,
+domainnet7,clipart → sketch,0,DINOv2,raw,,,,,88.31,85.56,81.71
+domainnet7,clipart → sketch,0,DINOv2,DSC transductive,True,,,,91.26,90.38,88.8
+domainnet7,clipart → sketch,0,DINOv2,DSC inductive,True,,,,91.17,90.28,88.71
+domainnet7,clipart → sketch,0,CLIP,raw,,,,,88.44,85.11,77.34
+domainnet7,clipart → sketch,0,CLIP,DSC transductive,True,,,,89.95,88.0,83.09
+domainnet7,clipart → sketch,0,CLIP,DSC inductive,True,,,,89.94,88.06,83.15
+domainnet7,clipart → sketch,0,SigLIP 2,raw,,,,,92.14,87.89,78.05
+domainnet7,clipart → sketch,0,SigLIP 2,DSC transductive,True,,,,96.93,96.27,93.89
+domainnet7,clipart → sketch,0,SigLIP 2,DSC inductive,True,,,,96.93,96.24,93.88
+domainnet7,clipart → sketch,0,Fusion (3),raw,,,,,93.45,90.96,85.97
+domainnet7,clipart → sketch,0,Fusion (3),DSC transductive,True,,,,96.1,95.56,93.99
+domainnet7,clipart → sketch,0,Fusion (3),DSC inductive,True,,,,96.03,95.52,93.9
+domainnet7,clipart → sketch,1,DINOv2,raw,,,,,87.15,84.36,80.44
+domainnet7,clipart → sketch,1,DINOv2,DSC transductive,True,,,,90.49,89.7,88.02
+domainnet7,clipart → sketch,1,DINOv2,DSC inductive,True,,,,90.4,89.47,87.82
+domainnet7,clipart → sketch,1,CLIP,raw,,,,,88.72,85.33,77.53
+domainnet7,clipart → sketch,1,CLIP,DSC transductive,True,,,,90.3,88.55,83.61
+domainnet7,clipart → sketch,1,CLIP,DSC inductive,True,,,,90.35,88.58,83.72
+domainnet7,clipart → sketch,1,SigLIP 2,raw,,,,,91.48,87.13,77.26
+domainnet7,clipart → sketch,1,SigLIP 2,DSC transductive,True,,,,96.26,95.66,93.41
+domainnet7,clipart → sketch,1,SigLIP 2,DSC inductive,True,,,,96.29,95.66,93.4
+domainnet7,clipart → sketch,1,Fusion (3),raw,,,,,92.5,89.93,85.03
+domainnet7,clipart → sketch,1,Fusion (3),DSC transductive,True,,,,95.5,94.99,93.36
+domainnet7,clipart → sketch,1,Fusion (3),DSC inductive,True,,,,95.42,94.87,93.27
+domainnet7,clipart → sketch,2,DINOv2,raw,,,,,87.62,84.98,81.19
+domainnet7,clipart → sketch,2,DINOv2,DSC transductive,True,,,,90.67,89.88,88.38
+domainnet7,clipart → sketch,2,DINOv2,DSC inductive,True,,,,90.59,89.75,88.28
+domainnet7,clipart → sketch,2,CLIP,raw,,,,,88.51,85.24,77.32
+domainnet7,clipart → sketch,2,CLIP,DSC transductive,True,,,,90.16,88.26,83.29
+domainnet7,clipart → sketch,2,CLIP,DSC inductive,True,,,,90.22,88.35,83.45
+domainnet7,clipart → sketch,2,SigLIP 2,raw,,,,,91.65,87.4,77.82
+domainnet7,clipart → sketch,2,SigLIP 2,DSC transductive,True,,,,96.51,95.83,93.51
+domainnet7,clipart → sketch,2,SigLIP 2,DSC inductive,True,,,,96.53,95.84,93.51
+domainnet7,clipart → sketch,2,Fusion (3),raw,,,,,92.66,90.32,85.5
+domainnet7,clipart → sketch,2,Fusion (3),DSC transductive,True,,,,95.49,94.9,93.48
+domainnet7,clipart → sketch,2,Fusion (3),DSC inductive,True,,,,95.47,94.86,93.47
+domainnet7,sketch → clipart,0,DINOv2,raw,,,,,95.81,94.75,90.69
+domainnet7,sketch → clipart,0,DINOv2,DSC transductive,True,,,,95.97,94.97,91.9
+domainnet7,sketch → clipart,0,DINOv2,DSC inductive,True,,,,95.86,94.84,91.71
+domainnet7,sketch → clipart,0,CLIP,raw,,,,,89.43,86.74,78.64
+domainnet7,sketch → clipart,0,CLIP,DSC transductive,True,,,,90.92,89.1,83.41
+domainnet7,sketch → clipart,0,CLIP,DSC inductive,True,,,,90.97,89.06,83.19
+domainnet7,sketch → clipart,0,SigLIP 2,raw,,,,,93.81,92.1,83.82
+domainnet7,sketch → clipart,0,SigLIP 2,DSC transductive,True,,,,96.93,96.16,93.6
+domainnet7,sketch → clipart,0,SigLIP 2,DSC inductive,True,,,,96.76,95.99,93.31
+domainnet7,sketch → clipart,0,Fusion (3),raw,,,,,97.21,96.18,92.54
+domainnet7,sketch → clipart,0,Fusion (3),DSC transductive,True,,,,97.77,97.17,95.15
+domainnet7,sketch → clipart,0,Fusion (3),DSC inductive,True,,,,97.68,97.06,94.99
+domainnet7,sketch → clipart,1,DINOv2,raw,,,,,95.06,94.07,90.16
+domainnet7,sketch → clipart,1,DINOv2,DSC transductive,True,,,,94.87,93.96,91.07
+domainnet7,sketch → clipart,1,DINOv2,DSC inductive,True,,,,94.82,93.97,91.02
+domainnet7,sketch → clipart,1,CLIP,raw,,,,,88.53,85.85,77.98
+domainnet7,sketch → clipart,1,CLIP,DSC transductive,True,,,,89.74,87.91,82.43
+domainnet7,sketch → clipart,1,CLIP,DSC inductive,True,,,,89.69,87.83,82.23
+domainnet7,sketch → clipart,1,SigLIP 2,raw,,,,,93.67,91.69,83.13
+domainnet7,sketch → clipart,1,SigLIP 2,DSC transductive,True,,,,96.34,95.53,92.89
+domainnet7,sketch → clipart,1,SigLIP 2,DSC inductive,True,,,,96.28,95.39,92.65
+domainnet7,sketch → clipart,1,Fusion (3),raw,,,,,96.51,95.53,91.97
+domainnet7,sketch → clipart,1,Fusion (3),DSC transductive,True,,,,96.79,96.17,94.25
+domainnet7,sketch → clipart,1,Fusion (3),DSC inductive,True,,,,96.76,96.12,94.15
+domainnet7,sketch → clipart,2,DINOv2,raw,,,,,95.32,94.37,90.37
+domainnet7,sketch → clipart,2,DINOv2,DSC transductive,True,,,,95.57,94.62,91.65
+domainnet7,sketch → clipart,2,DINOv2,DSC inductive,True,,,,95.5,94.54,91.5
+domainnet7,sketch → clipart,2,CLIP,raw,,,,,88.84,86.19,78.1
+domainnet7,sketch → clipart,2,CLIP,DSC transductive,True,,,,90.45,88.48,82.69
+domainnet7,sketch → clipart,2,CLIP,DSC inductive,True,,,,90.27,88.37,82.4
+domainnet7,sketch → clipart,2,SigLIP 2,raw,,,,,92.93,91.12,82.83
+domainnet7,sketch → clipart,2,SigLIP 2,DSC transductive,True,,,,95.91,95.17,92.59
+domainnet7,sketch → clipart,2,SigLIP 2,DSC inductive,True,,,,95.78,94.99,92.25
+domainnet7,sketch → clipart,2,Fusion (3),raw,,,,,96.39,95.34,91.84
+domainnet7,sketch → clipart,2,Fusion (3),DSC transductive,True,,,,96.95,96.32,94.41
+domainnet7,sketch → clipart,2,Fusion (3),DSC inductive,True,,,,96.91,96.22,94.22
+domainnet7,infograph → real,0,DINOv2,raw,,,,,49.87,49.75,48.88
+domainnet7,infograph → real,0,DINOv2,DSC transductive,True,,,,56.87,56.55,55.68
+domainnet7,infograph → real,0,DINOv2,DSC inductive,True,,,,56.36,55.99,55.07
+domainnet7,infograph → real,0,CLIP,raw,,,,,60.56,59.98,58.01
+domainnet7,infograph → real,0,CLIP,DSC transductive,True,,,,62.28,61.29,59.83
+domainnet7,infograph → real,0,CLIP,DSC inductive,True,,,,61.59,60.65,59.19
+domainnet7,infograph → real,0,SigLIP 2,raw,,,,,70.59,69.48,67.12
+domainnet7,infograph → real,0,SigLIP 2,DSC transductive,True,,,,70.22,69.14,67.42
+domainnet7,infograph → real,0,SigLIP 2,DSC inductive,True,,,,69.88,68.86,67.04
+domainnet7,infograph → real,0,Fusion (3),raw,,,,,61.49,61.09,60.38
+domainnet7,infograph → real,0,Fusion (3),DSC transductive,True,,,,66.51,66.2,65.57
+domainnet7,infograph → real,0,Fusion (3),DSC inductive,True,,,,65.88,65.49,64.75
+domainnet7,infograph → real,1,DINOv2,raw,,,,,51.1,51.13,50.37
+domainnet7,infograph → real,1,DINOv2,DSC transductive,True,,,,57.78,57.55,56.79
+domainnet7,infograph → real,1,DINOv2,DSC inductive,True,,,,57.43,57.2,56.42
+domainnet7,infograph → real,1,CLIP,raw,,,,,61.69,60.98,59.31
+domainnet7,infograph → real,1,CLIP,DSC transductive,True,,,,63.58,62.77,61.37
+domainnet7,infograph → real,1,CLIP,DSC inductive,True,,,,63.4,62.6,61.12
+domainnet7,infograph → real,1,SigLIP 2,raw,,,,,71.1,70.12,67.86
+domainnet7,infograph → real,1,SigLIP 2,DSC transductive,True,,,,71.12,70.19,68.5
+domainnet7,infograph → real,1,SigLIP 2,DSC inductive,True,,,,70.99,70.04,68.31
+domainnet7,infograph → real,1,Fusion (3),raw,,,,,62.59,62.39,61.68
+domainnet7,infograph → real,1,Fusion (3),DSC transductive,True,,,,67.75,67.53,66.82
+domainnet7,infograph → real,1,Fusion (3),DSC inductive,True,,,,67.4,67.19,66.45
+domainnet7,infograph → real,2,DINOv2,raw,,,,,51.1,50.85,50.03
+domainnet7,infograph → real,2,DINOv2,DSC transductive,True,,,,57.77,57.32,56.48
+domainnet7,infograph → real,2,DINOv2,DSC inductive,True,,,,57.42,56.97,56.01
+domainnet7,infograph → real,2,CLIP,raw,,,,,61.23,60.72,59.1
+domainnet7,infograph → real,2,CLIP,DSC transductive,True,,,,62.96,62.21,60.86
+domainnet7,infograph → real,2,CLIP,DSC inductive,True,,,,62.54,61.82,60.38
+domainnet7,infograph → real,2,SigLIP 2,raw,,,,,71.45,70.5,68.29
+domainnet7,infograph → real,2,SigLIP 2,DSC transductive,True,,,,70.78,69.65,67.97
+domainnet7,infograph → real,2,SigLIP 2,DSC inductive,True,,,,70.41,69.34,67.57
+domainnet7,infograph → real,2,Fusion (3),raw,,,,,62.47,62.23,61.68
+domainnet7,infograph → real,2,Fusion (3),DSC transductive,True,,,,66.95,66.71,66.12
+domainnet7,infograph → real,2,Fusion (3),DSC inductive,True,,,,66.55,66.24,65.55
+domainnet7,real → infograph,0,DINOv2,raw,,,,,86.44,78.63,62.93
+domainnet7,real → infograph,0,DINOv2,DSC transductive,True,,,,85.77,77.11,60.59
+domainnet7,real → infograph,0,DINOv2,DSC inductive,True,,,,86.34,77.8,61.12
+domainnet7,real → infograph,0,CLIP,raw,,,,,73.85,67.73,57.51
+domainnet7,real → infograph,0,CLIP,DSC transductive,True,,,,79.1,71.88,60.54
+domainnet7,real → infograph,0,CLIP,DSC inductive,True,,,,79.71,72.54,60.97
+domainnet7,real → infograph,0,SigLIP 2,raw,,,,,72.78,68.19,58.91
+domainnet7,real → infograph,0,SigLIP 2,DSC transductive,True,,,,82.88,76.27,66.94
+domainnet7,real → infograph,0,SigLIP 2,DSC inductive,True,,,,83.69,76.93,67.27
+domainnet7,real → infograph,0,Fusion (3),raw,,,,,82.75,76.48,64.79
+domainnet7,real → infograph,0,Fusion (3),DSC transductive,True,,,,86.92,79.84,68.21
+domainnet7,real → infograph,0,Fusion (3),DSC inductive,True,,,,87.51,80.51,68.61
+domainnet7,real → infograph,1,DINOv2,raw,,,,,86.51,78.69,62.94
+domainnet7,real → infograph,1,DINOv2,DSC transductive,True,,,,85.55,76.98,60.46
+domainnet7,real → infograph,1,DINOv2,DSC inductive,True,,,,85.62,76.92,60.27
+domainnet7,real → infograph,1,CLIP,raw,,,,,73.97,67.9,57.7
+domainnet7,real → infograph,1,CLIP,DSC transductive,True,,,,79.51,72.23,60.81
+domainnet7,real → infograph,1,CLIP,DSC inductive,True,,,,79.62,72.23,60.7
+domainnet7,real → infograph,1,SigLIP 2,raw,,,,,72.86,68.3,59.05
+domainnet7,real → infograph,1,SigLIP 2,DSC transductive,True,,,,83.01,76.33,67.07
+domainnet7,real → infograph,1,SigLIP 2,DSC inductive,True,,,,82.86,76.04,66.66
+domainnet7,real → infograph,1,Fusion (3),raw,,,,,82.74,76.59,64.94
+domainnet7,real → infograph,1,Fusion (3),DSC transductive,True,,,,87.0,79.86,68.23
+domainnet7,real → infograph,1,Fusion (3),DSC inductive,True,,,,87.07,79.81,67.82
+domainnet7,real → infograph,2,DINOv2,raw,,,,,86.38,78.5,62.78
+domainnet7,real → infograph,2,DINOv2,DSC transductive,True,,,,85.17,76.6,60.18
+domainnet7,real → infograph,2,DINOv2,DSC inductive,True,,,,85.46,76.97,60.41
+domainnet7,real → infograph,2,CLIP,raw,,,,,73.99,67.85,57.62
+domainnet7,real → infograph,2,CLIP,DSC transductive,True,,,,78.85,71.67,60.47
+domainnet7,real → infograph,2,CLIP,DSC inductive,True,,,,79.25,72.09,60.7
+domainnet7,real → infograph,2,SigLIP 2,raw,,,,,72.75,68.11,58.87
+domainnet7,real → infograph,2,SigLIP 2,DSC transductive,True,,,,82.42,75.7,66.48
+domainnet7,real → infograph,2,SigLIP 2,DSC inductive,True,,,,82.85,76.0,66.57
+domainnet7,real → infograph,2,Fusion (3),raw,,,,,82.73,76.48,64.75
+domainnet7,real → infograph,2,Fusion (3),DSC transductive,True,,,,86.51,79.34,67.85
+domainnet7,real → infograph,2,Fusion (3),DSC inductive,True,,,,86.85,79.7,67.96
+domainnet7,infograph → sketch,0,DINOv2,raw,,,,,53.24,50.8,47.51
+domainnet7,infograph → sketch,0,DINOv2,DSC transductive,True,,,,57.98,56.74,54.39
+domainnet7,infograph → sketch,0,DINOv2,DSC inductive,True,,,,57.84,56.58,54.27
+domainnet7,infograph → sketch,0,CLIP,raw,,,,,58.67,56.4,51.96
+domainnet7,infograph → sketch,0,CLIP,DSC transductive,True,,,,61.77,60.2,56.03
+domainnet7,infograph → sketch,0,CLIP,DSC inductive,True,,,,61.53,59.93,55.82
+domainnet7,infograph → sketch,0,SigLIP 2,raw,,,,,71.33,68.59,61.85
+domainnet7,infograph → sketch,0,SigLIP 2,DSC transductive,True,,,,70.59,69.11,66.21
+domainnet7,infograph → sketch,0,SigLIP 2,DSC inductive,True,,,,70.36,68.89,65.98
+domainnet7,infograph → sketch,0,Fusion (3),raw,,,,,63.64,61.62,57.96
+domainnet7,infograph → sketch,0,Fusion (3),DSC transductive,True,,,,68.07,67.25,65.08
+domainnet7,infograph → sketch,0,Fusion (3),DSC inductive,True,,,,67.64,66.82,64.68
+domainnet7,infograph → sketch,1,DINOv2,raw,,,,,53.92,51.66,48.62
+domainnet7,infograph → sketch,1,DINOv2,DSC transductive,True,,,,58.82,57.55,55.39
+domainnet7,infograph → sketch,1,DINOv2,DSC inductive,True,,,,58.88,57.62,55.52
+domainnet7,infograph → sketch,1,CLIP,raw,,,,,59.83,57.63,53.08
+domainnet7,infograph → sketch,1,CLIP,DSC transductive,True,,,,62.83,61.3,57.16
+domainnet7,infograph → sketch,1,CLIP,DSC inductive,True,,,,63.0,61.46,57.3
+domainnet7,infograph → sketch,1,SigLIP 2,raw,,,,,71.95,69.2,62.8
+domainnet7,infograph → sketch,1,SigLIP 2,DSC transductive,True,,,,71.63,70.12,67.17
+domainnet7,infograph → sketch,1,SigLIP 2,DSC inductive,True,,,,71.68,70.22,67.27
+domainnet7,infograph → sketch,1,Fusion (3),raw,,,,,64.37,62.29,58.76
+domainnet7,infograph → sketch,1,Fusion (3),DSC transductive,True,,,,68.94,68.16,66.02
+domainnet7,infograph → sketch,1,Fusion (3),DSC inductive,True,,,,69.05,68.28,66.18
+domainnet7,infograph → sketch,2,DINOv2,raw,,,,,53.86,51.54,48.45
+domainnet7,infograph → sketch,2,DINOv2,DSC transductive,True,,,,58.43,57.13,54.92
+domainnet7,infograph → sketch,2,DINOv2,DSC inductive,True,,,,58.23,56.88,54.7
+domainnet7,infograph → sketch,2,CLIP,raw,,,,,59.38,57.09,52.53
+domainnet7,infograph → sketch,2,CLIP,DSC transductive,True,,,,62.19,60.6,56.41
+domainnet7,infograph → sketch,2,CLIP,DSC inductive,True,,,,62.05,60.47,56.34
+domainnet7,infograph → sketch,2,SigLIP 2,raw,,,,,71.88,69.12,62.35
+domainnet7,infograph → sketch,2,SigLIP 2,DSC transductive,True,,,,71.48,69.87,66.84
+domainnet7,infograph → sketch,2,SigLIP 2,DSC inductive,True,,,,71.18,69.59,66.58
+domainnet7,infograph → sketch,2,Fusion (3),raw,,,,,64.38,62.15,58.7
+domainnet7,infograph → sketch,2,Fusion (3),DSC transductive,True,,,,68.19,67.49,65.34
+domainnet7,infograph → sketch,2,Fusion (3),DSC inductive,True,,,,67.88,67.09,65.02
+domainnet7,sketch → infograph,0,DINOv2,raw,,,,,85.35,75.45,58.18
+domainnet7,sketch → infograph,0,DINOv2,DSC transductive,True,,,,86.99,79.07,63.16
+domainnet7,sketch → infograph,0,DINOv2,DSC inductive,True,,,,87.0,79.01,62.86
+domainnet7,sketch → infograph,0,CLIP,raw,,,,,65.83,58.68,48.44
+domainnet7,sketch → infograph,0,CLIP,DSC transductive,True,,,,78.57,72.81,61.82
+domainnet7,sketch → infograph,0,CLIP,DSC inductive,True,,,,78.57,72.71,61.56
+domainnet7,sketch → infograph,0,SigLIP 2,raw,,,,,71.15,62.38,51.17
+domainnet7,sketch → infograph,0,SigLIP 2,DSC transductive,True,,,,89.32,83.97,73.86
+domainnet7,sketch → infograph,0,SigLIP 2,DSC inductive,True,,,,89.27,83.89,73.46
+domainnet7,sketch → infograph,0,Fusion (3),raw,,,,,81.91,72.81,57.99
+domainnet7,sketch → infograph,0,Fusion (3),DSC transductive,True,,,,90.46,84.18,72.2
+domainnet7,sketch → infograph,0,Fusion (3),DSC inductive,True,,,,90.48,84.12,71.85
+domainnet7,sketch → infograph,1,DINOv2,raw,,,,,85.18,75.21,57.89
+domainnet7,sketch → infograph,1,DINOv2,DSC transductive,True,,,,86.14,78.19,62.28
+domainnet7,sketch → infograph,1,DINOv2,DSC inductive,True,,,,86.2,78.18,61.97
+domainnet7,sketch → infograph,1,CLIP,raw,,,,,65.92,58.49,48.22
+domainnet7,sketch → infograph,1,CLIP,DSC transductive,True,,,,77.84,71.97,60.97
+domainnet7,sketch → infograph,1,CLIP,DSC inductive,True,,,,77.61,71.78,60.66
+domainnet7,sketch → infograph,1,SigLIP 2,raw,,,,,70.55,61.75,50.86
+domainnet7,sketch → infograph,1,SigLIP 2,DSC transductive,True,,,,88.56,83.08,72.9
+domainnet7,sketch → infograph,1,SigLIP 2,DSC inductive,True,,,,88.33,82.87,72.42
+domainnet7,sketch → infograph,1,Fusion (3),raw,,,,,81.69,72.47,57.7
+domainnet7,sketch → infograph,1,Fusion (3),DSC transductive,True,,,,89.31,82.95,71.17
+domainnet7,sketch → infograph,1,Fusion (3),DSC inductive,True,,,,89.33,82.83,70.8
+domainnet7,sketch → infograph,2,DINOv2,raw,,,,,85.65,75.72,58.41
+domainnet7,sketch → infograph,2,DINOv2,DSC transductive,True,,,,87.19,79.12,63.24
+domainnet7,sketch → infograph,2,DINOv2,DSC inductive,True,,,,87.25,78.96,62.82
+domainnet7,sketch → infograph,2,CLIP,raw,,,,,66.38,58.77,48.39
+domainnet7,sketch → infograph,2,CLIP,DSC transductive,True,,,,78.27,72.21,61.01
+domainnet7,sketch → infograph,2,CLIP,DSC inductive,True,,,,78.26,72.13,60.74
+domainnet7,sketch → infograph,2,SigLIP 2,raw,,,,,70.85,61.85,50.71
+domainnet7,sketch → infograph,2,SigLIP 2,DSC transductive,True,,,,88.33,83.04,72.91
+domainnet7,sketch → infograph,2,SigLIP 2,DSC inductive,True,,,,88.14,82.73,72.39
+domainnet7,sketch → infograph,2,Fusion (3),raw,,,,,82.11,72.95,58.03
+domainnet7,sketch → infograph,2,Fusion (3),DSC transductive,True,,,,89.98,83.45,71.56
+domainnet7,sketch → infograph,2,Fusion (3),DSC inductive,True,,,,89.91,83.31,71.1
+domainnet7,painting → clipart,0,DINOv2,raw,,,,,96.82,96.34,93.84
+domainnet7,painting → clipart,0,DINOv2,DSC transductive,True,,,,96.32,95.85,93.61
+domainnet7,painting → clipart,0,DINOv2,DSC inductive,True,,,,96.2,95.67,93.37
+domainnet7,painting → clipart,0,CLIP,raw,,,,,89.8,87.45,79.85
+domainnet7,painting → clipart,0,CLIP,DSC transductive,True,,,,90.22,88.35,82.92
+domainnet7,painting → clipart,0,CLIP,DSC inductive,True,,,,89.98,88.12,82.63
+domainnet7,painting → clipart,0,SigLIP 2,raw,,,,,96.51,95.52,91.01
+domainnet7,painting → clipart,0,SigLIP 2,DSC transductive,True,,,,97.29,96.58,93.92
+domainnet7,painting → clipart,0,SigLIP 2,DSC inductive,True,,,,97.09,96.42,93.7
+domainnet7,painting → clipart,0,Fusion (3),raw,,,,,97.4,96.98,95.0
+domainnet7,painting → clipart,0,Fusion (3),DSC transductive,True,,,,97.31,96.93,95.54
+domainnet7,painting → clipart,0,Fusion (3),DSC inductive,True,,,,97.16,96.78,95.29
+domainnet7,painting → clipart,1,DINOv2,raw,,,,,97.02,96.52,94.06
+domainnet7,painting → clipart,1,DINOv2,DSC transductive,True,,,,96.48,95.92,93.59
+domainnet7,painting → clipart,1,DINOv2,DSC inductive,True,,,,96.45,95.78,93.4
+domainnet7,painting → clipart,1,CLIP,raw,,,,,89.74,87.51,80.04
+domainnet7,painting → clipart,1,CLIP,DSC transductive,True,,,,90.1,88.25,82.81
+domainnet7,painting → clipart,1,CLIP,DSC inductive,True,,,,89.94,88.11,82.62
+domainnet7,painting → clipart,1,SigLIP 2,raw,,,,,96.59,95.54,90.99
+domainnet7,painting → clipart,1,SigLIP 2,DSC transductive,True,,,,97.01,96.33,93.79
+domainnet7,painting → clipart,1,SigLIP 2,DSC inductive,True,,,,96.93,96.23,93.65
+domainnet7,painting → clipart,1,Fusion (3),raw,,,,,97.54,97.14,95.05
+domainnet7,painting → clipart,1,Fusion (3),DSC transductive,True,,,,97.38,96.93,95.42
+domainnet7,painting → clipart,1,Fusion (3),DSC inductive,True,,,,97.34,96.86,95.28
+domainnet7,painting → clipart,2,DINOv2,raw,,,,,97.45,96.94,94.38
+domainnet7,painting → clipart,2,DINOv2,DSC transductive,True,,,,96.86,96.33,94.11
+domainnet7,painting → clipart,2,DINOv2,DSC inductive,True,,,,96.76,96.18,93.86
+domainnet7,painting → clipart,2,CLIP,raw,,,,,90.6,88.31,80.78
+domainnet7,painting → clipart,2,CLIP,DSC transductive,True,,,,90.86,89.19,83.73
+domainnet7,painting → clipart,2,CLIP,DSC inductive,True,,,,90.71,89.0,83.51
+domainnet7,painting → clipart,2,SigLIP 2,raw,,,,,97.02,96.12,91.67
+domainnet7,painting → clipart,2,SigLIP 2,DSC transductive,True,,,,97.51,96.8,94.37
+domainnet7,painting → clipart,2,SigLIP 2,DSC inductive,True,,,,97.38,96.61,94.08
+domainnet7,painting → clipart,2,Fusion (3),raw,,,,,98.07,97.54,95.47
+domainnet7,painting → clipart,2,Fusion (3),DSC transductive,True,,,,97.76,97.39,95.96
+domainnet7,painting → clipart,2,Fusion (3),DSC inductive,True,,,,97.65,97.26,95.71
+domainnet7,clipart → painting,0,DINOv2,raw,,,,,88.63,87.29,85.11
+domainnet7,clipart → painting,0,DINOv2,DSC transductive,True,,,,92.03,91.33,89.49
+domainnet7,clipart → painting,0,DINOv2,DSC inductive,True,,,,92.11,91.41,89.61
+domainnet7,clipart → painting,0,CLIP,raw,,,,,82.92,80.15,75.03
+domainnet7,clipart → painting,0,CLIP,DSC transductive,True,,,,87.82,85.75,81.59
+domainnet7,clipart → painting,0,CLIP,DSC inductive,True,,,,87.89,85.86,81.68
+domainnet7,clipart → painting,0,SigLIP 2,raw,,,,,82.47,80.36,75.19
+domainnet7,clipart → painting,0,SigLIP 2,DSC transductive,True,,,,95.47,94.31,91.23
+domainnet7,clipart → painting,0,SigLIP 2,DSC inductive,True,,,,95.63,94.47,91.4
+domainnet7,clipart → painting,0,Fusion (3),raw,,,,,89.72,88.1,85.66
+domainnet7,clipart → painting,0,Fusion (3),DSC transductive,True,,,,95.73,94.96,92.87
+domainnet7,clipart → painting,0,Fusion (3),DSC inductive,True,,,,95.73,94.96,92.91
+domainnet7,clipart → painting,1,DINOv2,raw,,,,,87.93,86.55,84.2
+domainnet7,clipart → painting,1,DINOv2,DSC transductive,True,,,,91.49,90.67,88.78
+domainnet7,clipart → painting,1,DINOv2,DSC inductive,True,,,,91.47,90.66,88.79
+domainnet7,clipart → painting,1,CLIP,raw,,,,,83.26,80.44,75.28
+domainnet7,clipart → painting,1,CLIP,DSC transductive,True,,,,88.28,86.39,82.11
+domainnet7,clipart → painting,1,CLIP,DSC inductive,True,,,,88.41,86.47,82.22
+domainnet7,clipart → painting,1,SigLIP 2,raw,,,,,81.84,79.57,74.5
+domainnet7,clipart → painting,1,SigLIP 2,DSC transductive,True,,,,95.04,93.9,90.89
+domainnet7,clipart → painting,1,SigLIP 2,DSC inductive,True,,,,95.06,93.95,90.92
+domainnet7,clipart → painting,1,Fusion (3),raw,,,,,89.14,87.49,84.92
+domainnet7,clipart → painting,1,Fusion (3),DSC transductive,True,,,,95.4,94.58,92.4
+domainnet7,clipart → painting,1,Fusion (3),DSC inductive,True,,,,95.41,94.59,92.41
+domainnet7,clipart → painting,2,DINOv2,raw,,,,,87.83,86.66,84.54
+domainnet7,clipart → painting,2,DINOv2,DSC transductive,True,,,,91.48,90.78,88.98
+domainnet7,clipart → painting,2,DINOv2,DSC inductive,True,,,,91.46,90.8,89.01
+domainnet7,clipart → painting,2,CLIP,raw,,,,,83.06,80.32,75.13
+domainnet7,clipart → painting,2,CLIP,DSC transductive,True,,,,87.93,85.86,81.57
+domainnet7,clipart → painting,2,CLIP,DSC inductive,True,,,,88.07,86.01,81.68
+domainnet7,clipart → painting,2,SigLIP 2,raw,,,,,82.21,80.12,75.04
+domainnet7,clipart → painting,2,SigLIP 2,DSC transductive,True,,,,95.1,93.76,90.69
+domainnet7,clipart → painting,2,SigLIP 2,DSC inductive,True,,,,95.16,93.88,90.8
+domainnet7,clipart → painting,2,Fusion (3),raw,,,,,89.15,87.55,85.09
+domainnet7,clipart → painting,2,Fusion (3),DSC transductive,True,,,,95.35,94.47,92.32
+domainnet7,clipart → painting,2,Fusion (3),DSC inductive,True,,,,95.37,94.51,92.38
+domainnet7,painting → quickdraw,0,DINOv2,raw,,,,,80.36,76.68,70.04
+domainnet7,painting → quickdraw,0,DINOv2,DSC transductive,True,,,,80.52,76.69,70.27
+domainnet7,painting → quickdraw,0,DINOv2,DSC inductive,False,,,,80.36,76.68,70.04
+domainnet7,painting → quickdraw,0,CLIP,raw,,,,,72.71,67.55,59.03
+domainnet7,painting → quickdraw,0,CLIP,DSC transductive,True,,,,74.75,70.14,62.84
+domainnet7,painting → quickdraw,0,CLIP,DSC inductive,False,,,,72.71,67.55,59.03
+domainnet7,painting → quickdraw,0,SigLIP 2,raw,,,,,90.09,85.82,77.64
+domainnet7,painting → quickdraw,0,SigLIP 2,DSC transductive,True,,,,89.01,86.2,80.83
+domainnet7,painting → quickdraw,0,SigLIP 2,DSC inductive,False,,,,90.09,85.82,77.64
+domainnet7,painting → quickdraw,0,Fusion (3),raw,,,,,87.96,84.6,78.25
+domainnet7,painting → quickdraw,0,Fusion (3),DSC transductive,True,,,,89.2,85.82,79.74
+domainnet7,painting → quickdraw,0,Fusion (3),DSC inductive,False,,,,87.96,84.6,78.25
+domainnet7,painting → quickdraw,1,DINOv2,raw,,,,,80.23,76.53,69.88
+domainnet7,painting → quickdraw,1,DINOv2,DSC transductive,True,,,,80.14,76.34,69.81
+domainnet7,painting → quickdraw,1,DINOv2,DSC inductive,False,,,,80.23,76.53,69.88
+domainnet7,painting → quickdraw,1,CLIP,raw,,,,,72.39,67.3,58.83
+domainnet7,painting → quickdraw,1,CLIP,DSC transductive,True,,,,74.0,69.53,62.4
+domainnet7,painting → quickdraw,1,CLIP,DSC inductive,False,,,,72.39,67.3,58.83
+domainnet7,painting → quickdraw,1,SigLIP 2,raw,,,,,89.84,85.5,77.3
+domainnet7,painting → quickdraw,1,SigLIP 2,DSC transductive,True,,,,88.78,85.87,80.4
+domainnet7,painting → quickdraw,1,SigLIP 2,DSC inductive,False,,,,89.84,85.5,77.3
+domainnet7,painting → quickdraw,1,Fusion (3),raw,,,,,87.5,84.21,77.81
+domainnet7,painting → quickdraw,1,Fusion (3),DSC transductive,True,,,,88.37,85.09,79.02
+domainnet7,painting → quickdraw,1,Fusion (3),DSC inductive,False,,,,87.5,84.21,77.81
+domainnet7,painting → quickdraw,2,DINOv2,raw,,,,,80.7,76.99,70.32
+domainnet7,painting → quickdraw,2,DINOv2,DSC transductive,True,,,,81.19,77.27,70.66
+domainnet7,painting → quickdraw,2,DINOv2,DSC inductive,False,,,,80.7,76.99,70.32
+domainnet7,painting → quickdraw,2,CLIP,raw,,,,,73.1,67.98,59.48
+domainnet7,painting → quickdraw,2,CLIP,DSC transductive,True,,,,75.03,70.24,62.97
+domainnet7,painting → quickdraw,2,CLIP,DSC inductive,False,,,,73.1,67.98,59.48
+domainnet7,painting → quickdraw,2,SigLIP 2,raw,,,,,90.31,86.1,77.96
+domainnet7,painting → quickdraw,2,SigLIP 2,DSC transductive,True,,,,89.44,86.69,81.23
+domainnet7,painting → quickdraw,2,SigLIP 2,DSC inductive,False,,,,90.31,86.1,77.96
+domainnet7,painting → quickdraw,2,Fusion (3),raw,,,,,87.83,84.69,78.45
+domainnet7,painting → quickdraw,2,Fusion (3),DSC transductive,True,,,,89.4,86.01,79.99
+domainnet7,painting → quickdraw,2,Fusion (3),DSC inductive,False,,,,87.83,84.69,78.45
+domainnet7,quickdraw → painting,0,DINOv2,raw,,,,,39.18,36.97,34.43
+domainnet7,quickdraw → painting,0,DINOv2,DSC transductive,True,,,,59.2,58.34,56.37
+domainnet7,quickdraw → painting,0,DINOv2,DSC inductive,True,,,,59.22,58.43,56.44
+domainnet7,quickdraw → painting,0,CLIP,raw,,,,,33.54,31.43,28.63
+domainnet7,quickdraw → painting,0,CLIP,DSC transductive,True,,,,54.44,53.25,50.71
+domainnet7,quickdraw → painting,0,CLIP,DSC inductive,True,,,,54.53,53.4,50.85
+domainnet7,quickdraw → painting,0,SigLIP 2,raw,,,,,37.24,35.71,32.06
+domainnet7,quickdraw → painting,0,SigLIP 2,DSC transductive,True,,,,68.43,67.1,64.23
+domainnet7,quickdraw → painting,0,SigLIP 2,DSC inductive,True,,,,68.51,67.21,64.36
+domainnet7,quickdraw → painting,0,Fusion (3),raw,,,,,40.37,37.83,34.93
+domainnet7,quickdraw → painting,0,Fusion (3),DSC transductive,True,,,,67.94,67.08,65.08
+domainnet7,quickdraw → painting,0,Fusion (3),DSC inductive,True,,,,68.07,67.22,65.2
+domainnet7,quickdraw → painting,1,DINOv2,raw,,,,,38.84,36.67,34.14
+domainnet7,quickdraw → painting,1,DINOv2,DSC transductive,True,,,,58.18,57.3,55.47
+domainnet7,quickdraw → painting,1,DINOv2,DSC inductive,True,,,,58.21,57.33,55.47
+domainnet7,quickdraw → painting,1,CLIP,raw,,,,,33.85,31.62,28.74
+domainnet7,quickdraw → painting,1,CLIP,DSC transductive,True,,,,54.38,53.3,50.89
+domainnet7,quickdraw → painting,1,CLIP,DSC inductive,True,,,,54.49,53.43,51.01
+domainnet7,quickdraw → painting,1,SigLIP 2,raw,,,,,37.25,35.71,32.09
+domainnet7,quickdraw → painting,1,SigLIP 2,DSC transductive,True,,,,67.43,66.21,63.43
+domainnet7,quickdraw → painting,1,SigLIP 2,DSC inductive,True,,,,67.49,66.27,63.48
+domainnet7,quickdraw → painting,1,Fusion (3),raw,,,,,40.46,37.84,34.83
+domainnet7,quickdraw → painting,1,Fusion (3),DSC transductive,True,,,,67.75,66.83,64.78
+domainnet7,quickdraw → painting,1,Fusion (3),DSC inductive,True,,,,67.8,66.97,64.88
+domainnet7,quickdraw → painting,2,DINOv2,raw,,,,,39.63,37.59,34.97
+domainnet7,quickdraw → painting,2,DINOv2,DSC transductive,True,,,,58.56,57.77,55.97
+domainnet7,quickdraw → painting,2,DINOv2,DSC inductive,True,,,,58.67,57.84,56.02
+domainnet7,quickdraw → painting,2,CLIP,raw,,,,,33.65,31.59,28.79
+domainnet7,quickdraw → painting,2,CLIP,DSC transductive,True,,,,54.72,53.5,50.96
+domainnet7,quickdraw → painting,2,CLIP,DSC inductive,True,,,,54.76,53.56,50.99
+domainnet7,quickdraw → painting,2,SigLIP 2,raw,,,,,37.75,36.29,32.51
+domainnet7,quickdraw → painting,2,SigLIP 2,DSC transductive,True,,,,68.14,66.82,64.01
+domainnet7,quickdraw → painting,2,SigLIP 2,DSC inductive,True,,,,68.22,66.85,64.04
+domainnet7,quickdraw → painting,2,Fusion (3),raw,,,,,40.86,38.3,35.27
+domainnet7,quickdraw → painting,2,Fusion (3),DSC transductive,True,,,,68.06,67.19,65.06
+domainnet7,quickdraw → painting,2,Fusion (3),DSC inductive,True,,,,68.15,67.24,65.11
+domainnet7,quickdraw → real,0,DINOv2,raw,,,,,29.82,29.5,29.37
+domainnet7,quickdraw → real,0,DINOv2,DSC transductive,True,,,,55.44,56.04,55.97
+domainnet7,quickdraw → real,0,DINOv2,DSC inductive,True,,,,55.43,55.96,55.87
+domainnet7,quickdraw → real,0,CLIP,raw,,,,,32.13,30.71,28.99
+domainnet7,quickdraw → real,0,CLIP,DSC transductive,True,,,,56.06,55.95,55.06
+domainnet7,quickdraw → real,0,CLIP,DSC inductive,True,,,,56.11,55.95,55.06
+domainnet7,quickdraw → real,0,SigLIP 2,raw,,,,,29.13,27.79,27.26
+domainnet7,quickdraw → real,0,SigLIP 2,DSC transductive,True,,,,69.36,69.21,68.02
+domainnet7,quickdraw → real,0,SigLIP 2,DSC inductive,True,,,,69.34,69.21,68.02
+domainnet7,quickdraw → real,0,Fusion (3),raw,,,,,30.93,30.35,29.17
+domainnet7,quickdraw → real,0,Fusion (3),DSC transductive,True,,,,66.0,66.8,66.86
+domainnet7,quickdraw → real,0,Fusion (3),DSC inductive,True,,,,65.99,66.77,66.77
+domainnet7,quickdraw → real,1,DINOv2,raw,,,,,29.47,29.21,29.0
+domainnet7,quickdraw → real,1,DINOv2,DSC transductive,True,,,,54.74,55.36,55.27
+domainnet7,quickdraw → real,1,DINOv2,DSC inductive,True,,,,54.58,55.21,55.14
+domainnet7,quickdraw → real,1,CLIP,raw,,,,,32.18,30.84,29.03
+domainnet7,quickdraw → real,1,CLIP,DSC transductive,True,,,,56.5,56.28,55.42
+domainnet7,quickdraw → real,1,CLIP,DSC inductive,True,,,,56.59,56.36,55.5
+domainnet7,quickdraw → real,1,SigLIP 2,raw,,,,,28.95,27.64,27.14
+domainnet7,quickdraw → real,1,SigLIP 2,DSC transductive,True,,,,68.03,68.03,67.06
+domainnet7,quickdraw → real,1,SigLIP 2,DSC inductive,True,,,,68.04,68.04,67.11
+domainnet7,quickdraw → real,1,Fusion (3),raw,,,,,30.74,30.16,29.0
+domainnet7,quickdraw → real,1,Fusion (3),DSC transductive,True,,,,65.48,66.43,66.51
+domainnet7,quickdraw → real,1,Fusion (3),DSC inductive,True,,,,65.4,66.37,66.48
+domainnet7,quickdraw → real,2,DINOv2,raw,,,,,30.1,29.81,29.55
+domainnet7,quickdraw → real,2,DINOv2,DSC transductive,True,,,,55.55,56.06,55.93
+domainnet7,quickdraw → real,2,DINOv2,DSC inductive,True,,,,55.46,55.97,55.82
+domainnet7,quickdraw → real,2,CLIP,raw,,,,,32.11,30.71,29.05
+domainnet7,quickdraw → real,2,CLIP,DSC transductive,True,,,,56.43,56.35,55.51
+domainnet7,quickdraw → real,2,CLIP,DSC inductive,True,,,,56.41,56.31,55.46
+domainnet7,quickdraw → real,2,SigLIP 2,raw,,,,,29.15,27.82,27.4
+domainnet7,quickdraw → real,2,SigLIP 2,DSC transductive,True,,,,69.04,69.01,67.93
+domainnet7,quickdraw → real,2,SigLIP 2,DSC inductive,True,,,,68.95,68.93,67.87
+domainnet7,quickdraw → real,2,Fusion (3),raw,,,,,31.01,30.48,29.3
+domainnet7,quickdraw → real,2,Fusion (3),DSC transductive,True,,,,66.29,67.1,67.16
+domainnet7,quickdraw → real,2,Fusion (3),DSC inductive,True,,,,66.16,66.96,67.01
+domainnet7,real → quickdraw,0,DINOv2,raw,,,,,79.1,74.63,67.23
+domainnet7,real → quickdraw,0,DINOv2,DSC transductive,True,,,,76.45,71.75,64.38
+domainnet7,real → quickdraw,0,DINOv2,DSC inductive,True,,,,76.77,72.09,64.65
+domainnet7,real → quickdraw,0,CLIP,raw,,,,,80.41,75.1,64.8
+domainnet7,real → quickdraw,0,CLIP,DSC transductive,True,,,,79.24,74.67,65.99
+domainnet7,real → quickdraw,0,CLIP,DSC inductive,True,,,,79.62,75.07,66.42
+domainnet7,real → quickdraw,0,SigLIP 2,raw,,,,,89.32,85.96,79.68
+domainnet7,real → quickdraw,0,SigLIP 2,DSC transductive,True,,,,85.27,82.22,76.78
+domainnet7,real → quickdraw,0,SigLIP 2,DSC inductive,True,,,,85.71,82.72,77.31
+domainnet7,real → quickdraw,0,Fusion (3),raw,,,,,88.29,85.25,78.44
+domainnet7,real → quickdraw,0,Fusion (3),DSC transductive,True,,,,87.46,84.24,77.62
+domainnet7,real → quickdraw,0,Fusion (3),DSC inductive,True,,,,87.72,84.62,78.0
+domainnet7,real → quickdraw,1,DINOv2,raw,,,,,78.84,74.42,67.01
+domainnet7,real → quickdraw,1,DINOv2,DSC transductive,True,,,,75.82,71.41,63.99
+domainnet7,real → quickdraw,1,DINOv2,DSC inductive,True,,,,75.49,71.08,63.63
+domainnet7,real → quickdraw,1,CLIP,raw,,,,,80.4,75.18,64.83
+domainnet7,real → quickdraw,1,CLIP,DSC transductive,True,,,,79.18,74.58,66.01
+domainnet7,real → quickdraw,1,CLIP,DSC inductive,True,,,,78.9,74.28,65.68
+domainnet7,real → quickdraw,1,SigLIP 2,raw,,,,,89.15,85.84,79.52
+domainnet7,real → quickdraw,1,SigLIP 2,DSC transductive,True,,,,84.91,82.04,76.66
+domainnet7,real → quickdraw,1,SigLIP 2,DSC inductive,True,,,,84.09,81.19,75.94
+domainnet7,real → quickdraw,1,Fusion (3),raw,,,,,88.04,85.11,78.3
+domainnet7,real → quickdraw,1,Fusion (3),DSC transductive,True,,,,86.87,83.73,77.32
+domainnet7,real → quickdraw,1,Fusion (3),DSC inductive,True,,,,86.43,83.28,76.83
+domainnet7,real → quickdraw,2,DINOv2,raw,,,,,77.91,73.49,66.22
+domainnet7,real → quickdraw,2,DINOv2,DSC transductive,True,,,,75.09,70.49,63.18
+domainnet7,real → quickdraw,2,DINOv2,DSC inductive,True,,,,74.93,70.34,63.07
+domainnet7,real → quickdraw,2,CLIP,raw,,,,,80.15,74.83,64.47
+domainnet7,real → quickdraw,2,CLIP,DSC transductive,True,,,,78.99,74.3,65.57
+domainnet7,real → quickdraw,2,CLIP,DSC inductive,True,,,,78.93,74.2,65.43
+domainnet7,real → quickdraw,2,SigLIP 2,raw,,,,,88.75,85.48,79.24
+domainnet7,real → quickdraw,2,SigLIP 2,DSC transductive,True,,,,84.43,81.54,76.21
+domainnet7,real → quickdraw,2,SigLIP 2,DSC inductive,True,,,,84.43,81.49,76.25
+domainnet7,real → quickdraw,2,Fusion (3),raw,,,,,87.56,84.63,77.83
+domainnet7,real → quickdraw,2,Fusion (3),DSC transductive,True,,,,86.47,83.26,76.8
+domainnet7,real → quickdraw,2,Fusion (3),DSC inductive,True,,,,86.35,83.18,76.7

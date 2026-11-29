@@ -12,7 +12,11 @@ import zipfile
 import numpy as np
 from PIL import Image
 
-COREL1K_REPO = "https://github.com/zitansmail/CBIR-New-Search-Engine-Approach"
+COREL1K_KAGGLE = "ambarish/wangdataset"   # Wang's 1,000 test images (SIMPLIcity), 0.jpg ... 999.jpg
+COREL1K_URL = f"https://www.kaggle.com/api/v1/datasets/download/{COREL1K_KAGGLE}"
+# Wang numbering: image n belongs to class n // 100 (class names as in the paper's result files)
+COREL1K_CLASSES = ["peolpe_and_villages_in_Africa", "beaches", "monuments", "bus", "dinosaurs", "elephants",
+                   "flowers", "horses", "mountains_and_snow", "foods"]
 COREL10K_URL = "https://www.kaggle.com/api/v1/datasets/download/michelwilson/corel10k"
 DN_PER_CELL = 6                   # DomainNet test split: at most 6 images per (class, domain)
 IMG_EXT = ("jpg", "jpeg", "png", "bmp", "JPG", "JPEG", "PNG", "BMP")
@@ -127,27 +131,45 @@ def _caltech256(cap):
     return HFSource(ds, keep), text[keep], np.array(["single"] * len(keep))
 
 
+def _kaggle_download(root, url, slug):
+    # the direct Kaggle URL sometimes returns an HTML page (seen from Colab); then use kagglehub, Kaggle's client
+    import shutil
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root, exist_ok=True)
+    z = os.path.join(root, "download.zip")
+    subprocess.run(["curl", "-sL", "--retry", "3", "-o", z, url], check=True)
+    if zipfile.is_zipfile(z):
+        zipfile.ZipFile(z).extractall(root)
+        os.remove(z)
+    else:
+        os.remove(z)
+        import kagglehub
+        shutil.copytree(kagglehub.dataset_download(slug), root, dirs_exist_ok=True)
+
+
 def _corel1k(root, cap):
-    if not os.path.isdir(root):
-        subprocess.run(["git", "clone", "-q", COREL1K_REPO, root], check=True)
-    base = os.path.join(root, "dataset")
+    """Order of the paper's runs: for each class (sorted names), the images with n % 100 >= 10, then the first ten,
+    by file name; the images are identical byte for byte to those used for the paper."""
+    found = lambda: sorted(glob.glob(os.path.join(root, "**", "Images", "999.jpg"), recursive=True))
+    if not found():
+        _kaggle_download(root, COREL1K_URL, COREL1K_KAGGLE)
+    base = os.path.dirname(found()[0])                        # the archive holds the same 1,000 images twice
+    ids = {int(f[:-4]) for f in os.listdir(base) if f.endswith(".jpg") and f[:-4].isdigit()}
+    assert ids == set(range(1000)), "Corel-1K: images 0.jpg ... 999.jpg expected"
     paths, labels = [], []
-    for split in ("training_set", "test_set"):
-        for cls in sorted(os.listdir(os.path.join(base, split))):
-            files = sorted(glob.glob(os.path.join(base, split, cls, "*.jpg")))
-            paths += files; labels += [cls] * len(files)
+    for first_ten in (False, True):
+        for cls in sorted(COREL1K_CLASSES):
+            k = COREL1K_CLASSES.index(cls)
+            sel = sorted((n for n in ids if n // 100 == k and (n % 100 < 10) == first_ten), key=lambda n: f"{n}.jpg")
+            paths += [os.path.join(base, f"{n}.jpg") for n in sel]; labels += [cls] * len(sel)
     labels = np.array(labels)
     idx = cap_per_cell(labels, np.zeros(len(labels)), cap)
     return PathSource([paths[i] for i in idx]), labels[idx], np.array(["single"] * len(idx))
 
 
 def _corel10k_dir(root):
-    if not os.path.isdir(root):
-        os.makedirs(root, exist_ok=True)
-        z = os.path.join(root, "corel10k.zip")
-        subprocess.run(["curl", "-sL", "-o", z, COREL10K_URL], check=True)
-        zipfile.ZipFile(z).extractall(root)
-        os.remove(z)
+    if not glob.glob(os.path.join(root, "**", "*.jp*g"), recursive=True):
+        _kaggle_download(root, COREL10K_URL, "michelwilson/corel10k")
     entries = [e for e in os.listdir(root) if not e.startswith((".", "__"))]
     if len(entries) == 1 and os.path.isdir(os.path.join(root, entries[0])):
         return _corel10k_dir(os.path.join(root, entries[0]))          # Kaggle archive: one folder "Corek-10k"

@@ -1,0 +1,18 @@
+collection,method,n images,mAP,X-mAP,within mAP,P@10,P@50,X-P@10,X-P@50,P@1,P@5,P@15
+PACS,"SigLIP 2, image ↔ image (raw)",9991,59.88,33.65,83.77,97.86,96.8,1.22,2.61,,,
+PACS,SigLIP 2 + DSC (ours),9991,88.75,84.18,85.92,97.76,96.98,6.38,15.5,,,
+PACS,"Caption-Matching (BLIP-2 captions, SigLIP 2)",9991,73.18,54.62,84.14,95.64,95.63,6.45,12.24,,,
+PACS,Fusion (3) + DSC (ours),9991,87.84,82.39,86.24,97.85,96.94,4.16,10.94,,,
+Office-Home,"SigLIP 2, image ↔ image (raw)",15588,44.32,29.88,59.93,88.04,77.08,17.24,24.1,,,
+Office-Home,SigLIP 2 + DSC (ours),15588,66.07,56.77,65.01,88.76,82.82,23.01,35.71,,,
+Office-Home,"Caption-Matching (BLIP-2 captions, SigLIP 2)",15588,52.91,44.3,49.93,86.21,78.45,35.89,42.98,,,
+Office-Home,Fusion (3) + DSC (ours),15588,64.57,56.22,63.24,86.78,80.35,24.7,36.92,,,
+DomainNet,"SigLIP 2, image ↔ image (raw)",12357,15.16,10.33,30.87,35.29,14.88,18.39,9.65,,,
+DomainNet,SigLIP 2 + DSC (ours),12357,27.43,23.03,33.47,45.66,24.04,29.83,18.41,,,
+DomainNet,"Caption-Matching (BLIP-2 captions, SigLIP 2)",12357,16.87,12.95,25.36,36.74,16.41,23.25,11.83,,,
+DomainNet,Fusion (3) + DSC (ours),12357,27.55,23.06,35.39,45.91,23.63,29.43,17.85,,,
+ImageNet-R,"SigLIP 2, image ↔ image (raw)",30000,26.55,18.69,36.5,66.74,46.33,25.84,24.76,,,
+ImageNet-R,SigLIP 2 + DSC (ours),30000,42.68,35.45,43.31,71.07,58.41,32.44,35.9,,,
+ImageNet-R,"Caption-Matching (BLIP-2 captions, SigLIP 2)",30000,30.51,24.25,34.36,69.49,51.37,34.58,31.62,,,
+ImageNet-R,Fusion (3) + DSC (ours),30000,41.12,34.99,41.5,68.31,56.46,32.48,35.39,,,
+"Office-Home, 12 tasks A → B (published protocol)","Caption-Matching (BLIP-2 captions, SigLIP 2)",15588,,,,,,,,83.19,79.84,73.27
