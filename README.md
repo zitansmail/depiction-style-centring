@@ -58,7 +58,7 @@ automatically from public sources. Protocol: leave-one-out on the whole collecti
 
 ## Results of the paper
 
-The exact files used in the paper are in `results/paper/`. Extract (from `results/paper/T2_main.csv`):
+The exact files used in the paper are in `results/paper/`. Extract (from [`results/paper/T2_main.csv`](results/paper/T2_main.csv)):
 
 | Collection | Descriptor | mAP raw → DSC | cross-depiction mAP raw → DSC |
 |---|---|---|---|
@@ -75,7 +75,7 @@ The exact files used in the paper are in `results/paper/`. Extract (from `result
 | ImageNet-R | SigLIP 2 | 26.55 → 42.68 | 18.69 → 35.45 |
 | ImageNet-R | Fusion | 31.78 → 41.12 | 24.82 → 34.99 |
 
-Published methods under their own protocol (from `results/paper/T4_literature.csv`):
+Published methods under their own protocol (from [`results/paper/T4_literature.csv`](results/paper/T4_literature.csv)):
 
 | Method | Office-Home P@1 | DomainNet P@50 |
 |---|---|---|
@@ -112,25 +112,25 @@ Open in Colab:
 | Paper | Content | File | Notebook |
 |---|---|---|---|
 | Table 1 | Requirements of the closest families of methods | (no data) | |
-| Table 2 | Depiction bias of frozen descriptors, raw → DSC | `results/paper/T1_flaw.csv` | DSC_Paper |
-| Table 3 | Main results: mAP and cross-depiction mAP, controls, baselines, oracles | `results/paper/T2_main.csv`, `T2_main_std.csv`, `clair_check.csv` | DSC_Paper |
-| Table 4 | Same for CLIP | `results/paper/T2_main.csv` (CLIP rows) | DSC_Paper |
-| Table 5 | Paired uncertainty: bootstrap over classes, drops per class and query | `results/revision/R2_uncertainty.csv`, `R2_per_depiction.csv` | DSC_Revision |
-| Table 6 | Top of the ranking: P@10, P@50, cross-depiction P@10 and P@50 | `results/revision/R1_toprank.csv` | DSC_Revision |
-| Table 7 | Single-depiction collections (gate) | `results/paper/T3_no_cost.csv` | DSC_Paper |
-| Table 8 | Gallery-only (inductive) run, 20% queries, 3 splits | `results/revision/R1_inductive.csv` | DSC_Revision |
-| Table 9 | Published methods under their own protocol (+ inductive variant) | `results/paper/T4_literature.csv`, `results/revision/R1_lit_inductive.csv` | both |
-| Table 10 | Per-task results with query and gallery counts | `results/revision/R1_lit_tasks.csv` | DSC_Revision |
-| Table 11 | Caption-Matching on the mixed galleries (BLIP-2 captions, SigLIP 2) | `results/revision/R2_caption_matching.csv`, `captions_*.json` | DSC_Revision |
-| Table 12 | Second labeller (CLIP ViT-B/16) and prompt wording | `results/revision/R2_labeller.csv` | DSC_Revision |
-| Table 13 | Gate on controlled gallery subsamples (660 subsamples × 3 descriptors) | `results/revision/R2_gate_sweep.csv` | DSC_Revision |
-| Sections 3.1, 5.3 | Bias measures on common support, capture edge cases | `results/revision/R1_gap_common.csv` | DSC_Revision |
-| Section 5.8 | Ablations: k-means groups (without and with the gate), minimum group size, gate threshold | `results/paper/T5_ablations.csv`, `T5_m1_gate.csv`, `T5_s1.csv` | DSC_Paper |
-| Section 5.10 | Collection update: frozen vs refitted statistics | `results/revision/R2_update.csv` | DSC_Revision |
-| Section 4 | Cost of each step | `results/paper/T6_cost.csv` | DSC_Paper |
+| Table 2 | Depiction bias of frozen descriptors, raw → DSC | [`results/paper/T1_flaw.csv`](results/paper/T1_flaw.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Table 3 | Main results: mAP and cross-depiction mAP, controls, baselines, oracles | [`results/paper/T2_main.csv`](results/paper/T2_main.csv), [`T2_main_std.csv`](results/paper/T2_main_std.csv), [`clair_check.csv`](results/paper/clair_check.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Table 4 | Same for CLIP | [`results/paper/T2_main.csv`](results/paper/T2_main.csv) (CLIP rows) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Table 5 | Paired uncertainty: bootstrap over classes, drops per class and query | [`results/revision/R2_uncertainty.csv`](results/revision/R2_uncertainty.csv), [`R2_per_depiction.csv`](results/revision/R2_per_depiction.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 6 | Top of the ranking: P@10, P@50, cross-depiction P@10 and P@50 | [`results/revision/R1_toprank.csv`](results/revision/R1_toprank.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 7 | Single-depiction collections (gate) | [`results/paper/T3_no_cost.csv`](results/paper/T3_no_cost.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Table 8 | Gallery-only (inductive) run, 20% queries, 3 splits | [`results/revision/R1_inductive.csv`](results/revision/R1_inductive.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 9 | Published methods under their own protocol (+ inductive variant) | [`results/paper/T4_literature.csv`](results/paper/T4_literature.csv), [`results/revision/R1_lit_inductive.csv`](results/revision/R1_lit_inductive.csv) | both |
+| Table 10 | Per-task results with query and gallery counts | [`results/revision/R1_lit_tasks.csv`](results/revision/R1_lit_tasks.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 11 | Caption-Matching on the mixed galleries (BLIP-2 captions, SigLIP 2) | [`results/revision/R2_caption_matching.csv`](results/revision/R2_caption_matching.csv), [`captions_*.json`](results/revision/) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 12 | Second labeller (CLIP ViT-B/16) and prompt wording | [`results/revision/R2_labeller.csv`](results/revision/R2_labeller.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Table 13 | Gate on controlled gallery subsamples (660 subsamples × 3 descriptors) | [`results/revision/R2_gate_sweep.csv`](results/revision/R2_gate_sweep.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Sections 3.1, 5.3 | Bias measures on common support, capture edge cases | [`results/revision/R1_gap_common.csv`](results/revision/R1_gap_common.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Section 5.8 | Ablations: k-means groups (without and with the gate), minimum group size, gate threshold | [`results/paper/T5_ablations.csv`](results/paper/T5_ablations.csv), [`T5_m1_gate.csv`](results/paper/T5_m1_gate.csv), [`T5_s1.csv`](results/paper/T5_s1.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Section 5.10 | Collection update: frozen vs refitted statistics | [`results/revision/R2_update.csv`](results/revision/R2_update.csv) | [DSC_Revision](notebooks/DSC_Revision.ipynb) |
+| Section 4 | Cost of each step | [`results/paper/T6_cost.csv`](results/paper/T6_cost.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
 | Figure 1 | Overview of DSC | (diagram) | |
-| Figure 2 | Two typical Office-Home queries | `results/paper/typical_queries.csv` | DSC_Paper |
-| Figure 3 | ImageNet-R (held out): gain per rendition | `results/paper/T5_renditions_DINOv2.csv`, `T5_renditions_Fusion3.csv` | DSC_Paper |
+| Figure 2 | Two typical Office-Home queries | [`results/paper/typical_queries.csv`](results/paper/typical_queries.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
+| Figure 3 | ImageNet-R (held out): gain per rendition | [`results/paper/T5_renditions_DINOv2.csv`](results/paper/T5_renditions_DINOv2.csv), [`T5_renditions_Fusion3.csv`](results/paper/T5_renditions_Fusion3.csv) | [DSC_Paper](notebooks/DSC_Paper.ipynb) |
 
 `scripts/reproduce.py` (above) recomputes the tables of the submitted paper as a command-line pipeline; the
 notebooks are the code that produced the files in `results/`.
