@@ -13,7 +13,6 @@ import numpy as np
 from PIL import Image
 
 COREL1K_KAGGLE = "ambarish/wangdataset"   # Wang's 1,000 test images (SIMPLIcity), 0.jpg ... 999.jpg
-COREL1K_URL = f"https://www.kaggle.com/api/v1/datasets/download/{COREL1K_KAGGLE}"
 # Wang numbering: image n belongs to class n // 100 (class names as in the paper's result files)
 COREL1K_CLASSES = ["peolpe_and_villages_in_Africa", "beaches", "monuments", "bus", "dinosaurs", "elephants",
                    "flowers", "horses", "mountains_and_snow", "foods"]
@@ -150,10 +149,11 @@ def _kaggle_download(root, url, slug):
 def _corel1k(root, cap):
     """Order of the paper's runs: for each class (sorted names), the images with n % 100 >= 10, then the first ten,
     by file name; the images are identical byte for byte to those used for the paper."""
-    found = lambda: sorted(glob.glob(os.path.join(root, "**", "Images", "999.jpg"), recursive=True))
-    if not found():
-        _kaggle_download(root, COREL1K_URL, COREL1K_KAGGLE)
-    base = os.path.dirname(found()[0])                        # the archive holds the same 1,000 images twice
+    base = os.path.join(root, "Images")
+    if not os.path.exists(os.path.join(base, "999.jpg")):     # Kaggle's own client, no account needed
+        import kagglehub
+        import shutil
+        shutil.copytree(os.path.join(kagglehub.dataset_download(COREL1K_KAGGLE), "Images"), base, dirs_exist_ok=True)
     ids = {int(f[:-4]) for f in os.listdir(base) if f.endswith(".jpg") and f[:-4].isdigit()}
     assert ids == set(range(1000)), "Corel-1K: images 0.jpg ... 999.jpg expected"
     paths, labels = [], []
