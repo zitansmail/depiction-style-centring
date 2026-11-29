@@ -135,7 +135,7 @@ Open in Colab:
 `scripts/reproduce.py` (above) recomputes the tables of the submitted paper as a command-line pipeline; the
 notebooks are the code that produced the files in `results/`.
 
-Exact image lists and per-query results (`DSC_Revision`, step E10): `results/revision/lists/` holds, for every collection, the evaluated images in the order of the descriptors (`images_<collection>.csv`: Hugging Face row or file, original file name when stored, class, depiction; the literature tasks are the depiction pairs of `images_officehome.csv` and `images_domainnet7.csv`), the per-query AP, cross- and within-depiction AP and P@10, raw and with DSC, for the four descriptors (`per_query_<collection>.csv.gz`), and their per-class means (`per_class.csv`), whose averages give back the mAP of Tables 3 and 7.
+Exact image lists and per-query results (`DSC_Revision`, step E10): [`results/revision/lists/`](results/revision/lists/) holds, for every collection, the evaluated images in the order of the descriptors (`images_<collection>.csv`: Hugging Face row or file, original file name when stored, class, depiction; the literature tasks are the depiction pairs of `images_officehome.csv` and `images_domainnet7.csv`), the per-query AP, cross- and within-depiction AP and P@10, raw and with DSC, for the four descriptors (`per_query_<collection>.csv.gz`), and their per-class means ([`per_class.csv`](results/revision/lists/per_class.csv)), whose averages give back the mAP of Tables 3 and 7.
 
 Precision under the literature protocol (`pair_precision` in both notebooks): for a task with queries Q and relevant
 gallery images R(q), P@k = 100 · Σ_q |top-k(q) ∩ R(q)| / Σ_q min(k, |R(q)|). Model, processor and dataset revisions:

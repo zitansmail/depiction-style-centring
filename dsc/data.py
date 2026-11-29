@@ -6,8 +6,6 @@ are depiction names ("single" for single-depiction collections). Subsets are dra
 import glob
 import os
 import re
-import subprocess
-import zipfile
 
 import numpy as np
 from PIL import Image
@@ -16,7 +14,7 @@ COREL1K_KAGGLE = "ambarish/wangdataset"   # Wang's 1,000 test images (SIMPLIcity
 # Wang numbering: image n belongs to class n // 100 (class names as in the paper's result files)
 COREL1K_CLASSES = ["peolpe_and_villages_in_Africa", "beaches", "monuments", "bus", "dinosaurs", "elephants",
                    "flowers", "horses", "mountains_and_snow", "foods"]
-COREL10K_URL = "https://www.kaggle.com/api/v1/datasets/download/michelwilson/corel10k"
+COREL10K_KAGGLE = "michelwilson/corel10k"
 DN_PER_CELL = 6                   # DomainNet test split: at most 6 images per (class, domain)
 IMG_EXT = ("jpg", "jpeg", "png", "bmp", "JPG", "JPEG", "PNG", "BMP")
 MIXED = ["pacs", "officehome", "domainnet", "imagenetr"]
@@ -130,22 +128,6 @@ def _caltech256(cap):
     return HFSource(ds, keep), text[keep], np.array(["single"] * len(keep))
 
 
-def _kaggle_download(root, url, slug):
-    # the direct Kaggle URL sometimes returns an HTML page (seen from Colab); then use kagglehub, Kaggle's client
-    import shutil
-    shutil.rmtree(root, ignore_errors=True)
-    os.makedirs(root, exist_ok=True)
-    z = os.path.join(root, "download.zip")
-    subprocess.run(["curl", "-sL", "--retry", "3", "-o", z, url], check=True)
-    if zipfile.is_zipfile(z):
-        zipfile.ZipFile(z).extractall(root)
-        os.remove(z)
-    else:
-        os.remove(z)
-        import kagglehub
-        shutil.copytree(kagglehub.dataset_download(slug), root, dirs_exist_ok=True)
-
-
 def _corel1k(root, cap):
     """Order of the paper's runs: for each class (sorted names), the images with n % 100 >= 10, then the first ten,
     by file name; the images are identical byte for byte to those used for the paper."""
@@ -168,8 +150,11 @@ def _corel1k(root, cap):
 
 
 def _corel10k_dir(root):
-    if not glob.glob(os.path.join(root, "**", "*.jp*g"), recursive=True):
-        _kaggle_download(root, COREL10K_URL, "michelwilson/corel10k")
+    if not glob.glob(os.path.join(root, "**", "*.jp*g"), recursive=True):   # Kaggle's own client, no account needed
+        import kagglehub
+        import shutil
+        shutil.rmtree(root, ignore_errors=True)
+        shutil.copytree(kagglehub.dataset_download(COREL10K_KAGGLE), root, dirs_exist_ok=True)
     entries = [e for e in os.listdir(root) if not e.startswith((".", "__"))]
     if len(entries) == 1 and os.path.isdir(os.path.join(root, entries[0])):
         return _corel10k_dir(os.path.join(root, entries[0]))          # Kaggle archive: one folder "Corek-10k"
