@@ -74,3 +74,15 @@ def test_pair_precision_matches_brute_force():
             top = np.argsort(-(bn @ an[q]), kind="stable")[:k]
             hits += sum(lb[j] == la[q] for j in top); den += min(k, int((lb == la[q]).sum()))
         assert abs(out[f"P@{k}"] - round(100 * hits / den, 2)) < 0.011
+
+
+def test_ties_keep_gallery_order():
+    # all gallery images equal: every score ties, so the ranking must be the gallery order
+    from dsc.metrics import pair_precision
+    xb = torch.ones(30, 4)
+    lb = np.array([1] * 5 + [0] * 25)                 # the five relevant images come first in the gallery
+    out = pair_precision(torch.ones(1, 4), xb, np.array([1]), lb, ks=(5,), device="cpu")
+    assert out["P@5"] == 100.0
+    x = torch.ones(12, 4)
+    labels = np.array([0] * 6 + [1] * 6)
+    assert per_query(x, labels, device="cpu")["P@10"].iloc[0] == 50.0

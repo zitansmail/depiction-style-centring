@@ -4,6 +4,7 @@ Collection protocol (CBIR): leave-one-out on the whole collection, cosine, relev
 depiction, metrics averaged per class. Mixed collections add cross-depiction mAP and P@10, within-depiction mAP and
 the depiction capture. Literature protocol: query depiction A against gallery depiction B, P@k of the official UCDIR
 code (relevant in the top k over min(k, number of relevant), pooled over the queries of a task).
+Rankings use a stable sort: tied scores keep the gallery order.
 """
 import numpy as np
 import pandas as pd
@@ -42,7 +43,7 @@ def per_query(x, labels, domains=None, chunk=256, device=DEVICE):
         sim = x[s:s + chunk] @ x.T
         r = torch.arange(sim.shape[0], device=device)
         sim[r, r + s] = float("-inf")
-        order = sim.argsort(1, descending=True)[:, :-1]          # the query itself is last and dropped
+        order = torch.sort(sim, dim=1, descending=True, stable=True).indices[:, :-1]  # query last, dropped
         same_c = lab[order] == lab[s:s + chunk, None]
         for k in TOP_KS:
             cols[f"P@{k}"].append(same_c[:, :k].float().mean(1))
@@ -82,7 +83,7 @@ def depiction_bias(x, labels, domains, chunk=256, k=10, device=DEVICE):
         sim = x[s:s + chunk] @ x.T
         r = torch.arange(sim.shape[0], device=device)
         sim[r, r + s] = float("-inf")
-        order = sim.argsort(1, descending=True)[:, :-1]
+        order = torch.sort(sim, dim=1, descending=True, stable=True).indices[:, :-1]
         lq, dq = lab[s:s + chunk], dom[s:s + chunk]
         same_c, same_d = lab[order] == lq[:, None], dom[order] == dq[:, None]
         cols["AP inter"].append(_ap(same_c & ~same_d, ~(same_c & same_d)))
@@ -112,7 +113,7 @@ def pair_precision(xa, xb, la, lb, ks, chunk=1024, device=DEVICE):
     kmax = min(max(ks), len(xb))
     hits, den = {k: 0.0 for k in ks}, {k: 0.0 for k in ks}
     for s in range(0, len(xa), chunk):
-        idx = (xa[s:s + chunk] @ xb.T).topk(kmax, dim=1).indices
+        idx = torch.sort(xa[s:s + chunk] @ xb.T, dim=1, descending=True, stable=True).indices[:, :kmax]
         rel = lb_t[idx] == la_t[s:s + chunk, None]
         for k in ks:
             hits[k] += float(rel[:, :k].sum())

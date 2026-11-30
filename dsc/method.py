@@ -92,6 +92,7 @@ class DSC:
         self.active = bool(gate_open(self.groups, self.tau))
         x = F.normalize(x.float(), dim=1)
         self.means = {int(w): x[torch.tensor(self.groups == w)].mean(0) for w in np.unique(self.groups)}
+        self.mu = x.mean(0)       # collection mean: fallback for a query word absent from the collection
         return self
 
     def transform(self, x):
@@ -105,5 +106,6 @@ class DSC:
         if not self.active:
             return xq
         words = (F.normalize(image_emb_q.float(), dim=1) @ self.word_emb.float().T).argmax(1).numpy()
-        fallback = self.means.get(MERGED, torch.zeros_like(xq[0]))
+        # a word absent from the collection (or merged there) uses the merged group, else the collection mean
+        fallback = self.means.get(MERGED, self.mu)
         return xq - torch.stack([self.means.get(int(w), fallback) for w in words])

@@ -203,7 +203,7 @@ def run_typical(ctx):
 
     def ranks_of(xv, q):
         sim = xv @ xv[q]; sim[q] = float("-inf")
-        order = sim.argsort(descending=True)[:-1].numpy()
+        order = torch.sort(sim, descending=True, stable=True).indices[:-1].numpy()
         rank = np.empty(len(xv), dtype=int); rank[order] = np.arange(1, len(order) + 1)
         return order, rank
 

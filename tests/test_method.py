@@ -47,3 +47,15 @@ def test_fit_transform_matches_functional_form():
     assert d.active and torch.allclose(d.transform(x), dsc(x, d.groups), atol=1e-6)
     # a query identical to collection image 0 is corrected with the mean of its group
     assert torch.allclose(d.transform_queries(x[:1], img[:1]), d.transform(x)[:1], atol=1e-6)
+
+
+def test_query_word_absent_from_collection_uses_collection_mean():
+    # collection named only with words 0 and 1 (no merged group); a query named with word 2 is centred on the mean
+    words = torch.eye(3)
+    img = torch.cat([words[0].repeat(40, 1), words[1].repeat(40, 1)]) + 0.01 * torch.randn(80, 3)
+    x = torch.randn(80, 8)
+    d = DSC().fit(x, img, words)
+    assert d.active and MERGED not in d.means
+    xq = torch.randn(2, 8)
+    expected = F.normalize(xq, dim=1) - F.normalize(x, dim=1).mean(0)
+    assert torch.allclose(d.transform_queries(xq, words[2].repeat(2, 1)), expected, atol=1e-6)
